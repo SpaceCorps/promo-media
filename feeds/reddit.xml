@@ -2,6 +2,28 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Reddit</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Reddit</description>
+<item><title>0.3.1, September: a quiet engine update for our free space MMO</title><description>We are retelling the history of SpaceCorps 2027 one release at a time, and some of those releases are small. This is one of them.
+
+On September 27, 2026 we shipped update 0.3.1. All it did was move the game to the latest version of its engine. Nothing changed in how the game looked or played, and that was the goal: an engine update that players notice usually means something broke.
+
+The one visible change was for us more than for pilots. The engine's developer panels, the F3 overlay and the profiler, fit next to each other in a small window instead of overlapping.
+
+The part that mattered to players was the updater. Anyone on 0.2.1 or later got 0.3.1 by itself: the game downloaded it, and a click on Restart to Update installed it. Pilots who installed through Hangar got it from Hangar. Only pilots still on 0.2.0 had to download it once by hand.
+
+Your pilot, ships, items, credits, clan and world carried over, as they do with every update.
+
+Small releases like this one keep the bigger ones possible, so we still write notes for them.
+
+Do you read the notes of maintenance updates, or only the ones with features?
+
+Picture: https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.3.1.jpg
+
+I work on the game.
+
+Notes: https://github.com/SpaceCorps/play/releases/tag/v0.3.1
+Steam: https://store.steampowered.com/app/2213580/
+Play: https://play.spacecorps.tech/
+Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.3.1.jpg</link><guid isPermaLink="false">reddit-0.3.1</guid><pubDate>Sun, 29 Nov 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.2.2, September: the first update our space MMO installed by itself, and the pointing hand</title><description>Update 0.2.2 of SpaceCorps 2027 went out on September 26, 2026, and it was a milestone in a quiet way: the first version that reached players through the game's own updater. If you were on 0.2.1, you clicked Restart to Update and that was it.
 
 What it changed was small but you feel it all the time. Every button, tab, switch, link, list row and menu now showed the pointing hand when you hovered it, where many had shown the plain arrow. In flight, the hand appeared over what a click acts on: cargo boxes, the station, ships and aliens. Empty space kept the arrow, and a click just beside a ship still selected it. Disabled buttons and empty hotbar slots kept the arrow too, because clicking them does nothing.
