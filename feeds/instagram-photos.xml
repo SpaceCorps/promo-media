@@ -2,6 +2,13 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Instagram photos</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Instagram photos</description>
+<item><title>0.3.2</title><description>White numbers on light green bars were a bad idea
+In late September, update 0.3.2 made every label, number and button in SpaceCorps 2027 easier to read.
+Hull and shield numbers turned dark over the coloured part of a bar and light over the empty part.
+Every screen went through a contrast test in English, Japanese and German.
+Free on Steam, link in bio.
+
+#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.3.2.jpg</link><guid isPermaLink="false">instagram-photos-0.3.2</guid><pubDate>Sun, 29 Nov 2026 15:00:00 +0100</pubDate></item>
 <item><title>0.3.1</title><description>Some updates are meant to go unnoticed
 Back in late September, update 0.3.1 moved SpaceCorps 2027 to the latest version of its engine.
 Nothing changed in how the game looked or played, and pilots on 0.2.1 or later got it by themselves.
