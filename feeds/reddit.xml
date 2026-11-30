@@ -2,6 +2,28 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Reddit</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Reddit</description>
+<item><title>0.3.4, September: every item in our free space MMO got a real 3D model</title><description>On September 27, 2026 we shipped update 0.3.4, and the flat drawn item icons of SpaceCorps 2027 were gone.
+
+Every item got a real 3D model, and its icon became a render of that model. That covered the hangar, the shop, Assembly, Galaxy Gates, cargo, the hotbar, item tooltips and the wiki's item tables.
+
+We wanted tiers to read at a glance. Items of the same family share a look, and higher tiers get more parts, more tick lights and a darker, polished finish. Mark II boosters have twin chambers, fins and two lights. Repair drones share one green repair colour, and their tier shows in their arms and lights.
+
+Laser ammo got colours that match what you see in flight: x1 red, x2 green, x3 blue, x4 magenta. Before, the icon and the beam did not agree.
+
+The frame around an item still shows its rarity and fusion level exactly as before, so nothing you had learned about reading a slot changed.
+
+The same update let you resize any window in flight from any side, and showed pilots of your own company in green on the minimap.
+
+Which item looks best to you as a model?
+
+Picture: https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.3.4.jpg
+
+I work on the game.
+
+Notes: https://github.com/SpaceCorps/play/releases/tag/v0.3.4
+Steam: https://store.steampowered.com/app/2213580/
+Play: https://play.spacecorps.tech/
+Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.3.4.jpg</link><guid isPermaLink="false">reddit-0.3.4</guid><pubDate>Mon, 30 Nov 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.3.1, September: a quiet engine update for our free space MMO</title><description>We are retelling the history of SpaceCorps 2027 one release at a time, and some of those releases are small. This is one of them.
 
 On September 27, 2026 we shipped update 0.3.1. All it did was move the game to the latest version of its engine. Nothing changed in how the game looked or played, and that was the goal: an engine update that players notice usually means something broke.

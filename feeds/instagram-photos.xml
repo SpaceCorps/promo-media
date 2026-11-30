@@ -2,6 +2,13 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Instagram photos</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Instagram photos</description>
+<item><title>0.3.4</title><description>We threw out every flat item icon in one go
+In late September, update 0.3.4 gave every item in SpaceCorps 2027 a real 3D model, and its icon became a render of it.
+Tiers read at a glance: more parts, more lights, a darker finish.
+Laser ammo matched the beams in flight: x1 red, x2 green, x3 blue, x4 magenta.
+Free on Steam, link in bio.
+
+#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.3.4.jpg</link><guid isPermaLink="false">instagram-photos-0.3.4</guid><pubDate>Mon, 30 Nov 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.3.3</title><description>Your missions got a face back in September
 Update 0.3.3 gave each company of SpaceCorps 2027 three officers who hand out its missions.
 One for combat, one for scouting, one for timed and special operations, each with a portrait and a line in their own words.
