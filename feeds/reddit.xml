@@ -2,6 +2,26 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Reddit</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Reddit</description>
+<item><title>0.4.2, September: destroyed ships in our free space MMO stopped leaving wrecks</title><description>On September 29, 2026, update 0.4.2 changed what is left behind when a player ship is destroyed. The picture is from two days before: a fight against a Bulwark that ended with the ship destroyed and a respawn at base.
+
+From 0.4.2 a destroyed player ship no longer leaves a wreck. No cargo box appears, whoever or whatever destroyed the ship: a pilot, an alien or a company pilot. The "Your wreck" card went away with it.
+
+The reason was simple. A player wreck's salvage was made from nothing, and respawning is free, so dying on purpose next to a station would have paid. We removed player wrecks for now and opened an issue for how they could come back with balanced rules.
+
+Aliens still drop their loot as boxes, and company pilots' ships still leave salvage.
+
+The same update made the Seeker and the Gorvane only fight back, stopped aliens stacking on your ship, and drew critical hits as ice cyan numbers ending in "!".
+
+Should player wrecks come back, and if so, what should they hold?
+
+Picture: https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.2.jpg
+
+I work on the game.
+
+Notes: https://github.com/SpaceCorps/play/releases/tag/v0.4.2
+Steam: https://store.steampowered.com/app/2213580/
+Play: https://play.spacecorps.tech/
+Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.2.jpg</link><guid isPermaLink="false">reddit-0.4.2</guid><pubDate>Tue, 01 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.3.4, September: every item in our free space MMO got a real 3D model</title><description>On September 27, 2026 we shipped update 0.3.4, and the flat drawn item icons of SpaceCorps 2027 were gone.
 
 Every item got a real 3D model, and its icon became a render of that model. That covered the hangar, the shop, Assembly, Galaxy Gates, cargo, the hotbar, item tooltips and the wiki's item tables.
