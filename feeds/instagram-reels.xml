@@ -2,6 +2,13 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Instagram Reels</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Instagram Reels</description>
+<item><title>0.4.3</title><description>There is a black hole in the middle of our PvP sectors
+It arrived with update 0.4.3 at the end of September 2026.
+Radiation starts 4,000 units out, the pull at 3,000, and any ship that reaches 300 is destroyed.
+Filmed on our current build.
+Free on Steam, link in bio.
+
+#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/v0.4.3/promo-9x16.mp4</link><guid isPermaLink="false">instagram-reels-0.4.3</guid><pubDate>Tue, 01 Dec 2026 15:00:00 +0100</pubDate></item>
 <item><title>0.4.0</title><description>Our base menu turned into a station you can fly the camera around
 Back in September, update 0.4.0 made Skylab a 3D space station that grows as you build it.
 The Core sits in the middle with six docking ports, and every module changes shape at levels 5, 10, 15 and 20.
