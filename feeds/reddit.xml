@@ -2,6 +2,26 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Reddit</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Reddit</description>
+<item><title>0.4.5, October: our free space MMO let you choose where to respawn</title><description>Before October 1, 2026, a destroyed ship in SpaceCorps 2027 always came back at its company's base, and the flight back to the fight was the real cost of dying. Update 0.4.5 changed that.
+
+The death screen became "Choose where to respawn" with three rows: your base, the nearest portal and the spot where you died, on keys 1, 2 and 3. The base is always open. The portal locks for 3 minutes after you use it, the spot for 5, and the lock starts when you respawn that way, not when you die. The keys only work once the explosion is over, so a thumb resting on the hotbar's 1 does not pick a place by accident.
+
+A portal or spot respawn gives you up to 5 seconds of protection: lasers, rockets and blasts do nothing, nobody can lock on, and aliens drop you. It ends early when you fire.
+
+A place inside the black hole's radiation is moved out to the edge, so the spot choice cannot drop you back into it.
+
+Everything else stayed the same: no items lost and no cost.
+
+Which do you pick most, base, portal or spot?
+
+Picture: https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.5.jpg
+
+I work on the game.
+
+Notes: https://github.com/SpaceCorps/play/releases/tag/v0.4.5
+Steam: https://store.steampowered.com/app/2213580/
+Play: https://play.spacecorps.tech/
+Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.5.jpg</link><guid isPermaLink="false">reddit-0.4.5</guid><pubDate>Wed, 02 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.4.2, September: destroyed ships in our free space MMO stopped leaving wrecks</title><description>On September 29, 2026, update 0.4.2 changed what is left behind when a player ship is destroyed. The picture is from two days before: a fight against a Bulwark that ended with the ship destroyed and a respawn at base.
 
 From 0.4.2 a destroyed player ship no longer leaves a wreck. No cargo box appears, whoever or whatever destroyed the ship: a pilot, an alien or a company pilot. The "Your wreck" card went away with it.
