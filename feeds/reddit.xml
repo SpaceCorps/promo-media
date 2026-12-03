@@ -2,6 +2,24 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Reddit</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Reddit</description>
+<item><title>0.4.8, October: the Dormant Swarm, a boss group that roams the PvP sectors of our free space MMO</title><description>We posted this fight in our Discord on October 3, 2026, the day update 0.4.8 put three swarms of alien bosses on the map. This one is the Dormant Swarm.
+
+It is a Dormant Force, built like a Wraith with 324,000 hull and lasers three times a typical fit's, and two Dormant Pulses built like Paragons. They sleep until they are hit. Then every member within 1,500 units joins against the first pilot who shot, and each fires a straight rocket every 5 seconds.
+
+They also travel. The swarm stays 8 to 15 minutes on one Danger Sector, then flies to a gate and jumps through it as a pilot does. Keep it under fire and it stays where it is, or jump after it. Every pilot in the world gets a chat line when it appears and every hour it lives, and a violet marker shows its sector.
+
+Our model said the smallest group that wins in Alpha is 4 pilots on x2 ammo, and one pilot alone never does.
+
+How many pilots do you bring when you go after it?
+
+Video: https://github.com/SpaceCorps/promo-media/releases/download/v0.4.8/promo-9x16.mp4
+
+I work on the game.
+
+Notes: https://github.com/SpaceCorps/play/releases/tag/v0.4.8
+Steam: https://store.steampowered.com/app/2213580/
+Play: https://play.spacecorps.tech/
+Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/v0.4.8/promo-9x16.mp4</link><guid isPermaLink="false">reddit-0.4.8</guid><pubDate>Thu, 03 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.4.5, October: our free space MMO let you choose where to respawn</title><description>Before October 1, 2026, a destroyed ship in SpaceCorps 2027 always came back at its company's base, and the flight back to the fight was the real cost of dying. Update 0.4.5 changed that.
 
 The death screen became "Choose where to respawn" with three rows: your base, the nearest portal and the spot where you died, on keys 1, 2 and 3. The base is always open. The portal locks for 3 minutes after you use it, the spot for 5, and the lock starts when you respawn that way, not when you die. The keys only work once the explosion is over, so a thumb resting on the hotbar's 1 does not pick a place by accident.
