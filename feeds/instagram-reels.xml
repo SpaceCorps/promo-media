@@ -2,6 +2,12 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Instagram Reels</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Instagram Reels</description>
+<item><title>0.4.11</title><description>Your drones fly a shape everyone can read
+Back in October 2026, update 0.4.11 gave each of the 16 drone formations its own pattern round your ship.
+Testudo is a roof of shields, Sanctum a heart, Stiletto a sword, Gyre a wheel.
+It turns with your ship, and other pilots see yours.
+Free on Steam, link in bio.
+#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/v0.4.11/promo-9x16.mp4</link><guid isPermaLink="false">instagram-reels-0.4.11</guid><pubDate>Fri, 04 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.4.10</title><description>Your drones can hold 16 different shapes round your ship
 Drone formations came with update 0.4.10 on October 5, 2026.
 Each one trades something: Testudo gives +14% shield for -5% all damage, Auger +21% laser damage for -9% speed.
