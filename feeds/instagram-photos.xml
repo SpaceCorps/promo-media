@@ -2,6 +2,12 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Instagram photos</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Instagram photos</description>
+<item><title>0.4.16</title><description>Starting a war is easy. Ending one takes both clans
+Back in October 2026, update 0.4.16 made clan wars end only by consent.
+Your leader asks for peace, the other clan accepts or declines, and a request lasts 24 hours.
+A decline means a wait of 1 hour before asking again.
+Free on Steam, link in bio.
+#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.16.jpg</link><guid isPermaLink="false">instagram-photos-0.4.16</guid><pubDate>Sat, 05 Dec 2026 20:00:00 +0100</pubDate></item>
 <item><title>0.4.9</title><description>Your Skylab started doing science in October
 Update 0.4.9, October 4, 2026, added the Research Centre, a Skylab module from Core level 10.
 You feed it resources, it turns them into science, and it researches 37 technologies, one for each thing Assembly makes.
@@ -107,12 +113,6 @@ You earned Wipe Points by playing and spent them in the Wipe Store on permanent 
 Free on Steam, link in bio.
 
 #spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.0.12.jpg</link><guid isPermaLink="false">instagram-photos-0.0.12</guid><pubDate>Thu, 26 Nov 2026 15:00:00 +0100</pubDate></item>
-<item><title>0.0.9</title><description>The first way to support the game
-Back on January 13, 2026, update 0.0.9 of our browser prototype added subscriptions.
-Payments went through Stripe, and premium status showed in one place in the interface.
-Free on Steam, link in bio.
-
-#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.0.9.jpg</link><guid isPermaLink="false">instagram-photos-0.0.9</guid><pubDate>Wed, 25 Nov 2026 15:00:00 +0100</pubDate></item>
 <item><title>0.0.5</title><description>Before SpaceCorps 2027, there was a browser game
 Back on January 11, 2026, update 0.0.5 of our browser prototype laid the foundation.
 Ship combat against players and aliens, portal jumps, a minimap, quests, a shop and a drag-and-drop hangar.
