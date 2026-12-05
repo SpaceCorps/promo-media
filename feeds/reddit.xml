@@ -2,6 +2,24 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Reddit</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Reddit</description>
+<item><title>0.4.14, October: our free space MMO got a research queue of five technologies</title><description>Back in October we shipped update 0.4.14, and research stopped waiting for you to come back.
+
+Before it, you had to come back to the Research Centre every time a technology finished. In 0.4.14 you could queue up to five. Press Queue on a technology while another one is researched, the tree shows order numbers, and each one starts by itself at the exact moment the one before it finishes, even while you are away. Nothing is paid when you queue, and a chain goes in order because each prerequisite must be researched, under way or queued ahead of it.
+
+The clip is from a later build than that release, so it shows the queue as it plays now.
+
+The same update added an asteroid mission at every level from 1 to 8, a badge for missions and Challenges you can accept, Roman numerals on every item name, and dropped x1 ammo to 5 Credits in the Shop.
+
+What do you queue first when you log off for the night?
+
+Video: https://github.com/SpaceCorps/promo-media/releases/download/v0.4.14/promo-9x16.mp4
+
+I work on the game.
+
+Notes: https://github.com/SpaceCorps/play/releases/tag/v0.4.14
+Steam: https://store.steampowered.com/app/2213580/
+Play: https://play.spacecorps.tech/
+Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/v0.4.14/promo-9x16.mp4</link><guid isPermaLink="false">reddit-0.4.14</guid><pubDate>Sat, 05 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.4.11, October: our free space MMO turned its 16 drone formations into shapes round your ship</title><description>Back in early October we shipped update 0.4.11, and one change from it still shows in every fight: drone formations became something you can see.
 
 In 0.4.11 each of the 16 formations got a pattern of its own round your ship, and the pattern turns with you. Testudo is a roof of shields, Sanctum a heart, Stiletto a sword, Gyre a wheel, and the Auger is a cone round the ship with its tip ahead. With no formation (Standard) your drones fly the plain escort.
