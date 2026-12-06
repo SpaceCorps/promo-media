@@ -2,6 +2,22 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Reddit</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Reddit</description>
+<item><title>0.4.17, October: the Danger Sector update woke a lost civilisation's machines in our free space MMO</title><description>Back on October 9 we shipped update 0.4.17, the Danger Sector update. When a season reaches day 11, the Tech Surge, the machines of a lost civilisation wake up.
+
+The clip is from that day: we posted it in our Discord to warn pilots that some sectors of DS-4 were taken. The top-left corner of DS-4 became the Dormant Swamp. A N.I.K.E. every 2 seconds, a N.U.K.E. every 5 seconds and two laser turrets of about 50,000 a hit fire at every ship they see within 4,300 units. None of them sees a cloaked ship. Five Inert Masses and two patrolling Voids live there, and The Unwakened sleeps in the middle with 10 million hull and 10 million shield.
+
+The same update put a pulsar and a giant excavator on DS-1, DS-2 and DS-3, which mines Thulium and rare ore when you fuel it with Dark Matter, and calls Slumbering Voids while it runs.
+
+Did you ever try to cross the swamp cloaked?
+
+Video: https://github.com/SpaceCorps/promo-media/releases/download/v0.4.17/promo-9x16.mp4
+
+I work on the game.
+
+Notes: https://github.com/SpaceCorps/play/releases/tag/v0.4.17
+Steam: https://store.steampowered.com/app/2213580/
+Play: https://play.spacecorps.tech/
+Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/v0.4.17/promo-9x16.mp4</link><guid isPermaLink="false">reddit-0.4.17</guid><pubDate>Sun, 06 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.4.14, October: our free space MMO got a research queue of five technologies</title><description>Back in October we shipped update 0.4.14, and research stopped waiting for you to come back.
 
 Before it, you had to come back to the Research Centre every time a technology finished. In 0.4.14 you could queue up to five. Press Queue on a technology while another one is researched, the tree shows order numbers, and each one starts by itself at the exact moment the one before it finishes, even while you are away. Nothing is paid when you queue, and a chain goes in order because each prerequisite must be researched, under way or queued ahead of it.
@@ -174,24 +190,6 @@ Notes: https://github.com/SpaceCorps/play/releases/tag/v0.1.0
 Steam: https://store.steampowered.com/app/2213580/
 Play: https://play.spacecorps.tech/
 Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/v0.1.0/promo-9x16.mp4</link><guid isPermaLink="false">reddit-0.1.0</guid><pubDate>Fri, 27 Nov 2026 10:00:00 +0100</pubDate></item>
-<item><title>0.0.11, January: the first drones of our space MMO, flying a Wingman formation in the browser prototype</title><description>This history post has footage from the day itself. On January 18, 2026, update 0.0.11 of our browser prototype added Drones V1.
-
-The drones flew in a Wingman formation, in rows of 2-2-4 around the player's ship. Their movement was interpolated so they glided into place, and the formation tightened depending on how the ship was rotated. We drew them with instanced rendering so a screen full of drones stayed fast. In the clip you can see them follow the ship while it shoots a Seeker.
-
-The same update reworked the background debris, with a Low, Medium and High density setting and no more clumps in one corner of the map. The safe zone around Mission Control grew from 1200 to 4800. In Assembly, the production queue scrolled sideways, and an item that lost module slots now handed its extra modifiers back to your inventory instead of eating them. We also fixed boosters that did not save their time between sessions.
-
-We rebuilt the game as SpaceCorps 2027, a native game, eight months after this.
-
-Which drone formation would you want first: tight around the ship, or spread out in front?
-
-Video: https://github.com/SpaceCorps/promo-media/releases/download/v0.0.11/promo-9x16.mp4
-
-I work on the game.
-
-Notes: our Discord announcements
-Steam: https://store.steampowered.com/app/2213580/
-Play: https://play.spacecorps.tech/
-Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/v0.0.11/promo-9x16.mp4</link><guid isPermaLink="false">reddit-0.0.11</guid><pubDate>Thu, 26 Nov 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.0.5, January: the browser prototype our space MMO grew out of</title><description>We are telling the story of SpaceCorps 2027 one release at a time, and it starts in a browser tab. Back on January 11, 2026, we shipped update 0.0.5 of our browser prototype, the game SpaceCorps 2027 was later rebuilt from.
 
 That release was the foundation. We wrote the real-time game loop and synced player positions over SignalR, so several pilots could share a map. Combat worked ship to ship and ship to alien, with damage, shields and ammo use, and aliens fought back when you shot them. You could jump through portals between maps, read your coordinates on a minimap, take quests, buy from a shop with item rarities, and fit your ship in a drag-and-drop hangar. There was a ranking, player statistics and an in-game wiki too.
