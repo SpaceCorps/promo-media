@@ -2,6 +2,12 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Instagram photos</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Instagram photos</description>
+<item><title>0.4.19</title><description>Hide behind a rock and it takes the hit
+Back in October 2026, update 0.4.19 turned asteroids into cover.
+A laser or rocket whose line runs through an asteroid hits the asteroid instead.
+A shot fired from inside one is swallowed by it.
+Free on Steam, link in bio.
+#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.19.jpg</link><guid isPermaLink="false">instagram-photos-0.4.19</guid><pubDate>Sun, 06 Dec 2026 20:00:00 +0100</pubDate></item>
 <item><title>0.4.18</title><description>The excavator was there all along
 Back in October 2026, update 0.4.18 fixed a gap in the Danger Sector update.
 In 0.4.17 the pulsars and giant excavators showed only after you logged in again on the map.
@@ -107,12 +113,6 @@ Small squads patrolled your company's maps and joined your fights. Same update: 
 Free on Steam, link in bio.
 
 #spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.2.0.jpg</link><guid isPermaLink="false">instagram-photos-0.2.0</guid><pubDate>Fri, 27 Nov 2026 15:00:00 +0100</pubDate></item>
-<item><title>0.0.13</title><description>The browser prototype's last update
-Back on February 15, 2026, update 0.0.13 added 9 quests, among them Phantasm Hunter, Marathon and Sector Sweep.
-It also let you fade every HUD window with one opacity setting.
-Free on Steam, link in bio.
-
-#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.0.13.jpg</link><guid isPermaLink="false">instagram-photos-0.0.13</guid><pubDate>Thu, 26 Nov 2026 20:00:00 +0100</pubDate></item>
 <item><title>0.0.5</title><description>Before SpaceCorps 2027, there was a browser game
 Back on January 11, 2026, update 0.0.5 of our browser prototype laid the foundation.
 Ship combat against players and aliens, portal jumps, a minimap, quests, a shop and a drag-and-drop hangar.
