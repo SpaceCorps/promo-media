@@ -2,6 +2,12 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Instagram photos</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Instagram photos</description>
+<item><title>0.4.18</title><description>The excavator was there all along
+Back in October 2026, update 0.4.18 fixed a gap in the Danger Sector update.
+In 0.4.17 the pulsars and giant excavators showed only after you logged in again on the map.
+From 0.4.18 they appear the moment you jump in through a gate.
+Free on Steam, link in bio.
+#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.18.jpg</link><guid isPermaLink="false">instagram-photos-0.4.18</guid><pubDate>Sun, 06 Dec 2026 15:00:00 +0100</pubDate></item>
 <item><title>0.4.16</title><description>Starting a war is easy. Ending one takes both clans
 Back in October 2026, update 0.4.16 made clan wars end only by consent.
 Your leader asks for peace, the other clan accepts or declines, and a request lasts 24 hours.
@@ -107,12 +113,6 @@ It also let you fade every HUD window with one opacity setting.
 Free on Steam, link in bio.
 
 #spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.0.13.jpg</link><guid isPermaLink="false">instagram-photos-0.0.13</guid><pubDate>Thu, 26 Nov 2026 20:00:00 +0100</pubDate></item>
-<item><title>0.0.12</title><description>Every season ended the same way: a black hole eruption
-Back on January 24, 2026, update 0.0.12 of our browser prototype added seasons and wipes.
-You earned Wipe Points by playing and spent them in the Wipe Store on permanent boosts. Your equipped ship was protected.
-Free on Steam, link in bio.
-
-#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.0.12.jpg</link><guid isPermaLink="false">instagram-photos-0.0.12</guid><pubDate>Thu, 26 Nov 2026 15:00:00 +0100</pubDate></item>
 <item><title>0.0.5</title><description>Before SpaceCorps 2027, there was a browser game
 Back on January 11, 2026, update 0.0.5 of our browser prototype laid the foundation.
 Ship combat against players and aliens, portal jumps, a minimap, quests, a shop and a drag-and-drop hangar.
