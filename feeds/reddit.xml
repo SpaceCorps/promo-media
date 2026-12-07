@@ -2,6 +2,24 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Reddit</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Reddit</description>
+<item><title>0.4.20, October: the giant excavators in our free space MMO started laying twice as much</title><description>Back in October we shipped update 0.4.20, and the giant excavators in the Danger Sectors became worth a lot more.
+
+The excavators started laying twice as much of every resource. A run of Thulium in Alpha went from 4,821 to 9,643. A run of Velkonite or Orvium was capped at 8 hours of a level 20 collector, where it had been 4. The Star System map also began marking every Danger Sector's excavator in its state's colour, so you could see from afar which ones were running.
+
+The clip is from a later build than that release, a fight at a giant excavator in a Danger Sector.
+
+The same update added the Ore Bay, a Skylab module that moves the ore you carry into your Resource storage. It also renewed your sign-in while you play, so you were no longer signed out in the middle of a flight, and made the Wrath Wardens chase the pilot who hit them.
+
+Do you guard an excavator run, or wait for someone else to start one?
+
+Video: https://github.com/SpaceCorps/promo-media/releases/download/v0.4.20/promo-9x16.mp4
+
+I work on the game.
+
+Notes: https://github.com/SpaceCorps/play/releases/tag/v0.4.20
+Steam: https://store.steampowered.com/app/2213580/
+Play: https://play.spacecorps.tech/
+Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/v0.4.20/promo-9x16.mp4</link><guid isPermaLink="false">reddit-0.4.20</guid><pubDate>Mon, 07 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.4.17, October: the Danger Sector update woke a lost civilisation's machines in our free space MMO</title><description>Back on October 9 we shipped update 0.4.17, the Danger Sector update. When a season reaches day 11, the Tech Surge, the machines of a lost civilisation wake up.
 
 The clip is from that day: we posted it in our Discord to warn pilots that some sectors of DS-4 were taken. The top-left corner of DS-4 became the Dormant Swamp. A N.I.K.E. every 2 seconds, a N.U.K.E. every 5 seconds and two laser turrets of about 50,000 a hit fire at every ship they see within 4,300 units. None of them sees a cloaked ship. Five Inert Masses and two patrolling Voids live there, and The Unwakened sleeps in the middle with 10 million hull and 10 million shield.
@@ -172,24 +190,6 @@ Notes: https://github.com/SpaceCorps/play/releases/tag/v0.2.2
 Steam: https://store.steampowered.com/app/2213580/
 Play: https://play.spacecorps.tech/
 Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.2.2.jpg</link><guid isPermaLink="false">reddit-0.2.2</guid><pubDate>Sat, 28 Nov 2026 10:00:00 +0100</pubDate></item>
-<item><title>0.1.0, September: our space MMO left the browser and came back as SpaceCorps 2027, a native game</title><description>The browser prototype went quiet after February. On September 25, 2026, it came back as something else: update 0.1.0, the first public build of SpaceCorps 2027.
-
-We rebuilt the SpaceCorps space MMO as a native desktop game for Windows, macOS and Linux. The core stayed familiar. You fly for one of three corporations, fight aliens and other pilots in real time, found or join a clan, craft and fuse equipment, and climb the ranking through a 30-day season. The interface came in ten languages, and the game needed 4 GB of RAM and 400 MB of disk space.
-
-It was rough in places, and the notes said so. The builds were unsigned, so macOS and Windows warned on first launch. The Windows build had only passed automated checks, there was no installer, and one public server carried everyone.
-
-The clip is from October and November, so it shows the game as it plays now rather than on day one. A lot happened in the weeks after this, and the next posts in the series go through it.
-
-If you played the browser version, what did you want to see survive the rebuild?
-
-Video: https://github.com/SpaceCorps/promo-media/releases/download/v0.1.0/promo-9x16.mp4
-
-I work on the game.
-
-Notes: https://github.com/SpaceCorps/play/releases/tag/v0.1.0
-Steam: https://store.steampowered.com/app/2213580/
-Play: https://play.spacecorps.tech/
-Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/v0.1.0/promo-9x16.mp4</link><guid isPermaLink="false">reddit-0.1.0</guid><pubDate>Fri, 27 Nov 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.0.5, January: the browser prototype our space MMO grew out of</title><description>We are telling the story of SpaceCorps 2027 one release at a time, and it starts in a browser tab. Back on January 11, 2026, we shipped update 0.0.5 of our browser prototype, the game SpaceCorps 2027 was later rebuilt from.
 
 That release was the foundation. We wrote the real-time game loop and synced player positions over SignalR, so several pilots could share a map. Combat worked ship to ship and ship to alien, with damage, shields and ammo use, and aliens fought back when you shot them. You could jump through portals between maps, read your coordinates on a minimap, take quests, buy from a shop with item rarities, and fit your ship in a drag-and-drop hangar. There was a ranking, player statistics and an in-game wiki too.
