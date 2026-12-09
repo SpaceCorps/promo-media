@@ -2,6 +2,23 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Reddit</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Reddit</description>
+<item><title>0.4.26, October: our free space MMO added five containers you can only earn</title><description>Back in October, update 0.4.26 rebuilt the Universe Wipe and added the things it pays out. One of them was a set of five containers: Specimen Vault, Foundry Crucible, Chroma Archive, Survey Canister and Reagent Rack.
+
+We set two rules for them from the start. They are earned, never sold, and bound to your account. And the odds are printed on the Containers page and in the wiki, with every opening recorded together with its seed. You get them from your rank at the wipe, from the daily rewards calendar, from achievements and from administrators.
+
+The same update added 40 achievements with 32 titles and a calendar of 29 daily tiles for each season, so there were plenty of ways to collect a few before the wipe.
+
+The clip is the one we posted in our Discord that week: opening containers one after another and seeing what comes out of each.
+
+Which of the five do you open first when you have a stack?
+
+Video: https://github.com/SpaceCorps/promo-media/releases/download/v0.4.26/promo-9x16.mp4
+
+I work on the game.
+Notes: https://github.com/SpaceCorps/play/releases/tag/v0.4.26
+Steam: https://store.steampowered.com/app/2213580/
+Play: https://play.spacecorps.tech/
+Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/v0.4.26/promo-9x16.mp4</link><guid isPermaLink="false">reddit-0.4.26</guid><pubDate>Wed, 09 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.4.23, October: our free space MMO let you cancel a queued craft and get everything back</title><description>Back in October we shipped update 0.4.23, and it let you take back a craft you queued by mistake.
 
 Every running or waiting job in the Production Queue and the P.E.T. Cradle got a cross. Press it, then press again within three seconds to confirm. Everything comes back with no fee: the Credits, the Thulium, every unit of every material, and for an upgrade the very same piece with its tier and its buffs. The jobs behind it move up, and only the time the job had run is lost.
@@ -169,28 +186,6 @@ Notes: https://github.com/SpaceCorps/play/releases/tag/v0.3.4
 Steam: https://store.steampowered.com/app/2213580/
 Play: https://play.spacecorps.tech/
 Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.3.4.jpg</link><guid isPermaLink="false">reddit-0.3.4</guid><pubDate>Mon, 30 Nov 2026 10:00:00 +0100</pubDate></item>
-<item><title>0.3.1, September: a quiet engine update for our free space MMO</title><description>We are retelling the history of SpaceCorps 2027 one release at a time, and some of those releases are small. This is one of them.
-
-On September 27, 2026 we shipped update 0.3.1. All it did was move the game to the latest version of its engine. Nothing changed in how the game looked or played, and that was the goal: an engine update that players notice usually means something broke.
-
-The one visible change was for us more than for pilots. The engine's developer panels, the F3 overlay and the profiler, fit next to each other in a small window instead of overlapping.
-
-The part that mattered to players was the updater. Anyone on 0.2.1 or later got 0.3.1 by itself: the game downloaded it, and a click on Restart to Update installed it. Pilots who installed through Hangar got it from Hangar. Only pilots still on 0.2.0 had to download it once by hand.
-
-Your pilot, ships, items, credits, clan and world carried over, as they do with every update.
-
-Small releases like this one keep the bigger ones possible, so we still write notes for them.
-
-Do you read the notes of maintenance updates, or only the ones with features?
-
-Picture: https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.3.1.jpg
-
-I work on the game.
-
-Notes: https://github.com/SpaceCorps/play/releases/tag/v0.3.1
-Steam: https://store.steampowered.com/app/2213580/
-Play: https://play.spacecorps.tech/
-Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.3.1.jpg</link><guid isPermaLink="false">reddit-0.3.1</guid><pubDate>Sun, 29 Nov 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.0.5, January: the browser prototype our space MMO grew out of</title><description>We are telling the story of SpaceCorps 2027 one release at a time, and it starts in a browser tab. Back on January 11, 2026, we shipped update 0.0.5 of our browser prototype, the game SpaceCorps 2027 was later rebuilt from.
 
 That release was the foundation. We wrote the real-time game loop and synced player positions over SignalR, so several pilots could share a map. Combat worked ship to ship and ship to alien, with damage, shields and ammo use, and aliens fought back when you shot them. You could jump through portals between maps, read your coordinates on a minimap, take quests, buy from a shop with item rarities, and fit your ship in a drag-and-drop hangar. There was a ranking, player statistics and an in-game wiki too.
