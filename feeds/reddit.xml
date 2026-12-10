@@ -2,6 +2,23 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Reddit</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Reddit</description>
+<item><title>0.5.1, November: our free space MMO rebuilt its clan maze as a fogged map of 20 by 11 cells</title><description>Back in November, update 0.5.1 reworked the Clan Gates that 0.5.0 had opened. The maze now filled the whole map, 20 by 11 cells, and the flight view had fog, so you could not see what was round the next corner.
+
+The party waited in a shut start room and the run began by itself when everyone had arrived. The Warlord's room stayed locked until the Crystalys and their Twins were dead, which was 45 of 235 aliens for a party of 5. Packs you woke hunted you through the corridors, and the Warlord got seven abilities.
+
+We also gave the runs more room: time limits of 95, 130 and 165 minutes by stage, six loot zones instead of four, and from stage 2 a booster to choose three times a run. The gates opened from season day 1 in every world.
+
+The clan mode carries a different name in the game now, but the fogged maze started here.
+
+Do you prefer a maze you can see whole, or one you have to scout under fog?
+
+Picture: https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.1.jpg
+
+I work on the game.
+Notes: https://github.com/SpaceCorps/play/releases/tag/v0.5.1
+Steam: https://store.steampowered.com/app/2213580/
+Play: https://play.spacecorps.tech/
+Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.1.jpg</link><guid isPermaLink="false">reddit-0.5.1</guid><pubDate>Thu, 10 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.4.26, October: our free space MMO added five containers you can only earn</title><description>Back in October, update 0.4.26 rebuilt the Universe Wipe and added the things it pays out. One of them was a set of five containers: Specimen Vault, Foundry Crucible, Chroma Archive, Survey Canister and Reagent Rack.
 
 We set two rules for them from the start. They are earned, never sold, and bound to your account. And the odds are printed on the Containers page and in the wiki, with every opening recorded together with its seed. You get them from your rank at the wipe, from the daily rewards calendar, from achievements and from administrators.
@@ -164,28 +181,6 @@ Notes: https://github.com/SpaceCorps/play/releases/tag/v0.4.2
 Steam: https://store.steampowered.com/app/2213580/
 Play: https://play.spacecorps.tech/
 Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.2.jpg</link><guid isPermaLink="false">reddit-0.4.2</guid><pubDate>Tue, 01 Dec 2026 10:00:00 +0100</pubDate></item>
-<item><title>0.3.4, September: every item in our free space MMO got a real 3D model</title><description>On September 27, 2026 we shipped update 0.3.4, and the flat drawn item icons of SpaceCorps 2027 were gone.
-
-Every item got a real 3D model, and its icon became a render of that model. That covered the hangar, the shop, Assembly, Galaxy Gates, cargo, the hotbar, item tooltips and the wiki's item tables.
-
-We wanted tiers to read at a glance. Items of the same family share a look, and higher tiers get more parts, more tick lights and a darker, polished finish. Mark II boosters have twin chambers, fins and two lights. Repair drones share one green repair colour, and their tier shows in their arms and lights.
-
-Laser ammo got colours that match what you see in flight: x1 red, x2 green, x3 blue, x4 magenta. Before, the icon and the beam did not agree.
-
-The frame around an item still shows its rarity and fusion level exactly as before, so nothing you had learned about reading a slot changed.
-
-The same update let you resize any window in flight from any side, and showed pilots of your own company in green on the minimap.
-
-Which item looks best to you as a model?
-
-Picture: https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.3.4.jpg
-
-I work on the game.
-
-Notes: https://github.com/SpaceCorps/play/releases/tag/v0.3.4
-Steam: https://store.steampowered.com/app/2213580/
-Play: https://play.spacecorps.tech/
-Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.3.4.jpg</link><guid isPermaLink="false">reddit-0.3.4</guid><pubDate>Mon, 30 Nov 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.0.5, January: the browser prototype our space MMO grew out of</title><description>We are telling the story of SpaceCorps 2027 one release at a time, and it starts in a browser tab. Back on January 11, 2026, we shipped update 0.0.5 of our browser prototype, the game SpaceCorps 2027 was later rebuilt from.
 
 That release was the foundation. We wrote the real-time game loop and synced player positions over SignalR, so several pilots could share a map. Combat worked ship to ship and ship to alien, with damage, shields and ammo use, and aliens fought back when you shot them. You could jump through portals between maps, read your coordinates on a minimap, take quests, buy from a shop with item rarities, and fit your ship in a drag-and-drop hangar. There was a ranking, player statistics and an in-game wiki too.

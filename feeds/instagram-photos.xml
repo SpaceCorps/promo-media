@@ -2,6 +2,11 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Instagram photos</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Instagram photos</description>
+<item><title>0.5.1</title><description>Back in November our clan maze grew to fill the whole map
+Update 0.5.1 reworked the Clan Gates: 20 by 11 cells, under fog.
+The party starts together in a shut room, and the Warlord waits behind a locked door.
+Free on Steam, link in bio.
+#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.1.jpg</link><guid isPermaLink="false">instagram-photos-0.5.1</guid><pubDate>Thu, 10 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.5.0</title><description>Back in November we parked a mothership in Danger Sector 4
 Update 0.5.0, the PvE update, brought the Tesseract.
 1,600,000 hull and 1,200,000 shield in Alpha, made as a fight for a very large group.
@@ -72,13 +77,6 @@ The same small update stopped the flicker on the login screen and in Skylab.
 Free on Steam, link in bio.
 
 #spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.1.jpg</link><guid isPermaLink="false">instagram-photos-0.4.1</guid><pubDate>Mon, 30 Nov 2026 20:00:00 +0100</pubDate></item>
-<item><title>0.3.4</title><description>We threw out every flat item icon in one go
-In late September, update 0.3.4 gave every item in SpaceCorps 2027 a real 3D model, and its icon became a render of it.
-Tiers read at a glance: more parts, more lights, a darker finish.
-Laser ammo matched the beams in flight: x1 red, x2 green, x3 blue, x4 magenta.
-Free on Steam, link in bio.
-
-#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.3.4.jpg</link><guid isPermaLink="false">instagram-photos-0.3.4</guid><pubDate>Mon, 30 Nov 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.0.5</title><description>Before SpaceCorps 2027, there was a browser game
 Back on January 11, 2026, update 0.0.5 of our browser prototype laid the foundation.
 Ship combat against players and aliens, portal jumps, a minimap, quests, a shop and a drag-and-drop hangar.
