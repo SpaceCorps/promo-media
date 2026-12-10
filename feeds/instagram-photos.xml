@@ -2,6 +2,11 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Instagram photos</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Instagram photos</description>
+<item><title>0.5.3</title><description>Back in November we gave the black hole a temper
+Update 0.5.3: a N.U.K.E. swallowed by the Danger Sector 4 black hole wakes 10 Slumbering Voids.
+They hunt the pilot who fired it for 10 minutes, unless he parks inside the hole's 4,200-unit circle.
+Free on Steam, link in bio.
+#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.3.jpg</link><guid isPermaLink="false">instagram-photos-0.5.3</guid><pubDate>Thu, 10 Dec 2026 20:00:00 +0100</pubDate></item>
 <item><title>0.5.2</title><description>The Wraith gave up hull and got a laser and a plate slot back
 Back in November, update 0.5.2 rebalanced every base ship.
 Wraith: 256,000 hull (324,000), 13 lasers (12), 10 hull plate slots (9).
@@ -76,13 +81,6 @@ The picture is from a fight against a Bulwark two days before.
 Free on Steam, link in bio.
 
 #spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.2.jpg</link><guid isPermaLink="false">instagram-photos-0.4.2</guid><pubDate>Tue, 01 Dec 2026 10:00:00 +0100</pubDate></item>
-<item><title>0.4.1</title><description>Since late September, everyone can see your clan
-Update 0.4.1 put each pilot's clan tag in gold after their company letter, like [M] [VNGD] nova.
-It shows on name tags in flight, in the target panel and in chat, and changes at once when a pilot switches clan.
-The same small update stopped the flicker on the login screen and in Skylab.
-Free on Steam, link in bio.
-
-#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.1.jpg</link><guid isPermaLink="false">instagram-photos-0.4.1</guid><pubDate>Mon, 30 Nov 2026 20:00:00 +0100</pubDate></item>
 <item><title>0.0.5</title><description>Before SpaceCorps 2027, there was a browser game
 Back on January 11, 2026, update 0.0.5 of our browser prototype laid the foundation.
 Ship combat against players and aliens, portal jumps, a minimap, quests, a shop and a drag-and-drop hangar.
