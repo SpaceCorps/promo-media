@@ -2,6 +2,12 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Instagram photos</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Instagram photos</description>
+<item><title>0.5.2</title><description>The Wraith gave up hull and got a laser and a plate slot back
+Back in November, update 0.5.2 rebalanced every base ship.
+Wraith: 256,000 hull (324,000), 13 lasers (12), 10 hull plate slots (9).
+The Storm went the other way, to 180,000 hull.
+Free on Steam, link in bio.
+#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.2.jpg</link><guid isPermaLink="false">instagram-photos-0.5.2</guid><pubDate>Thu, 10 Dec 2026 15:00:00 +0100</pubDate></item>
 <item><title>0.5.1</title><description>Back in November our clan maze grew to fill the whole map
 Update 0.5.1 reworked the Clan Gates: 20 by 11 cells, under fog.
 The party starts together in a shut room, and the Warlord waits behind a locked door.
