@@ -2,6 +2,23 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Reddit</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Reddit</description>
+<item><title>0.5.4, November: our free space MMO added a Pilot Skill Tree of 18 stats that survive every wipe</title><description>Back in November, update 0.5.4 brought the Pilot Skill Tree. It has 18 stats that level from 1 to 100 by what you do. Fighting trains Laser tech and Grit, picking up cargo trains Instinct, collecting from your Skylab trains Extraction, and so on. Nothing is spent and nothing is chosen.
+
+The levels belong to you, not to a ship, and they survive every wipe. A wipe takes a lot; these levels are something a pilot keeps.
+
+Everybody started at level 1 in every stat, and level 1 was not free. A laser did 80 % of its damage and hit 80 % of the time, and a rocket was a dud 20 % of the time. At level 100, Heft adds 10 % hull and Thruster theory 15 % speed.
+
+The same update grew the Galaxy Gates from one gate to six and added Mines and a Sell button in the Shop.
+
+Which skill did you notice levelling first?
+
+Picture: https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.4.jpg
+
+I work on the game.
+Notes: https://github.com/SpaceCorps/play/releases/tag/v0.5.4
+Steam: https://store.steampowered.com/app/2213580/
+Play: https://play.spacecorps.tech/
+Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.4.jpg</link><guid isPermaLink="false">reddit-0.5.4</guid><pubDate>Fri, 11 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.5.1, November: our free space MMO rebuilt its clan maze as a fogged map of 20 by 11 cells</title><description>Back in November, update 0.5.1 reworked the Clan Gates that 0.5.0 had opened. The maze now filled the whole map, 20 by 11 cells, and the flight view had fog, so you could not see what was round the next corner.
 
 The party waited in a shut start room and the run began by itself when everyone had arrived. The Warlord's room stayed locked until the Crystalys and their Twins were dead, which was 45 of 235 aliens for a party of 5. Packs you woke hunted you through the corridors, and the Warlord got seven abilities.
@@ -161,26 +178,6 @@ Notes: https://github.com/SpaceCorps/play/releases/tag/v0.4.5
 Steam: https://store.steampowered.com/app/2213580/
 Play: https://play.spacecorps.tech/
 Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.5.jpg</link><guid isPermaLink="false">reddit-0.4.5</guid><pubDate>Wed, 02 Dec 2026 10:00:00 +0100</pubDate></item>
-<item><title>0.4.2, September: destroyed ships in our free space MMO stopped leaving wrecks</title><description>On September 29, 2026, update 0.4.2 changed what is left behind when a player ship is destroyed. The picture is from two days before: a fight against a Bulwark that ended with the ship destroyed and a respawn at base.
-
-From 0.4.2 a destroyed player ship no longer leaves a wreck. No cargo box appears, whoever or whatever destroyed the ship: a pilot, an alien or a company pilot. The "Your wreck" card went away with it.
-
-The reason was simple. A player wreck's salvage was made from nothing, and respawning is free, so dying on purpose next to a station would have paid. We removed player wrecks for now and opened an issue for how they could come back with balanced rules.
-
-Aliens still drop their loot as boxes, and company pilots' ships still leave salvage.
-
-The same update made the Seeker and the Gorvane only fight back, stopped aliens stacking on your ship, and drew critical hits as ice cyan numbers ending in "!".
-
-Should player wrecks come back, and if so, what should they hold?
-
-Picture: https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.2.jpg
-
-I work on the game.
-
-Notes: https://github.com/SpaceCorps/play/releases/tag/v0.4.2
-Steam: https://store.steampowered.com/app/2213580/
-Play: https://play.spacecorps.tech/
-Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.2.jpg</link><guid isPermaLink="false">reddit-0.4.2</guid><pubDate>Tue, 01 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.0.5, January: the browser prototype our space MMO grew out of</title><description>We are telling the story of SpaceCorps 2027 one release at a time, and it starts in a browser tab. Back on January 11, 2026, we shipped update 0.0.5 of our browser prototype, the game SpaceCorps 2027 was later rebuilt from.
 
 That release was the foundation. We wrote the real-time game loop and synced player positions over SignalR, so several pilots could share a map. Combat worked ship to ship and ship to alien, with damage, shields and ammo use, and aliens fought back when you shot them. You could jump through portals between maps, read your coordinates on a minimap, take quests, buy from a shop with item rarities, and fit your ship in a drag-and-drop hangar. There was a ranking, player statistics and an in-game wiki too.
