@@ -2,6 +2,11 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Instagram photos</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Instagram photos</description>
+<item><title>0.5.7</title><description>Back in November we added a ship built to keep friends alive
+Update 0.5.7 brought the Miyuki, a support ship in five levels.
+Channel Heal links to a friend within 1,200 units: 50,000 hull a second for 5 s.
+Free on Steam, link in bio.
+#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.7.jpg</link><guid isPermaLink="false">instagram-photos-0.5.7</guid><pubDate>Sat, 12 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.5.6</title><description>Back in November we gave lasers a way to miss less
 Update 0.5.6 added Laser Optics I to V, five craftable Extras.
 Each adds +2 to +10 points of laser hit chance, held at 100 %. Only the best one you fit counts.
@@ -82,13 +87,6 @@ A tank, not a better ship.
 Free on Steam, link in bio.
 
 #spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.6.jpg</link><guid isPermaLink="false">instagram-photos-0.4.6</guid><pubDate>Wed, 02 Dec 2026 15:00:00 +0100</pubDate></item>
-<item><title>0.4.5</title><description>Dying stopped meaning the long flight home
-Since update 0.4.5 on October 1, 2026, the death screen offers three places to respawn.
-Your base, the nearest portal (locked 3 minutes after use) or the spot where you died (locked 5 minutes).
-A portal or spot respawn protects you for 5 seconds, until your first shot.
-Free on Steam, link in bio.
-
-#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.5.jpg</link><guid isPermaLink="false">instagram-photos-0.4.5</guid><pubDate>Wed, 02 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.0.5</title><description>Before SpaceCorps 2027, there was a browser game
 Back on January 11, 2026, update 0.0.5 of our browser prototype laid the foundation.
 Ship combat against players and aliens, portal jumps, a minimap, quests, a shop and a drag-and-drop hangar.

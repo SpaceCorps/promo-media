@@ -2,6 +2,23 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Reddit</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Reddit</description>
+<item><title>0.5.7, November: our free space MMO added the Miyuki, a support ship in five levels</title><description>Back in November, update 0.5.7 added the Miyuki, a ship made for keeping other pilots alive. You research it in the Skylab after the Paragon, build level I in the Assembly, and then turn that same ship into level II, III, IV and V. Its fit and everything installed stay on it, and a level cannot be skipped or bought.
+
+Its tools are links. Channel Heal, from level II, ties you to a friendly ship of your group or company within 1,200 units, and for 5 s that ship gets 50,000 hull a second. Channel Shield links to a friend's shield the same way. Its Heal Pod also lasts 7.5 s instead of 5 s.
+
+An honest note from the time: nobody had flown most of the update's numbers yet when it shipped, and we said so in the notes.
+
+The same update rebuilt the Forge around sockets and added 44 missions for levels 11 to 14.
+
+Would you fly support in a group, or do you always want the damage seat?
+
+Picture: https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.7.jpg
+
+I work on the game.
+Notes: https://github.com/SpaceCorps/play/releases/tag/v0.5.7
+Steam: https://store.steampowered.com/app/2213580/
+Play: https://play.spacecorps.tech/
+Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.7.jpg</link><guid isPermaLink="false">reddit-0.5.7</guid><pubDate>Sat, 12 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.5.4, November: our free space MMO added a Pilot Skill Tree of 18 stats that survive every wipe</title><description>Back in November, update 0.5.4 brought the Pilot Skill Tree. It has 18 stats that level from 1 to 100 by what you do. Fighting trains Laser tech and Grit, picking up cargo trains Instinct, collecting from your Skylab trains Extraction, and so on. Nothing is spent and nothing is chosen.
 
 The levels belong to you, not to a ship, and they survive every wipe. A wipe takes a lot; these levels are something a pilot keeps.
@@ -158,26 +175,6 @@ Notes: https://github.com/SpaceCorps/play/releases/tag/v0.4.8
 Steam: https://store.steampowered.com/app/2213580/
 Play: https://play.spacecorps.tech/
 Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/v0.4.8/promo-9x16.mp4</link><guid isPermaLink="false">reddit-0.4.8</guid><pubDate>Thu, 03 Dec 2026 10:00:00 +0100</pubDate></item>
-<item><title>0.4.5, October: our free space MMO let you choose where to respawn</title><description>Before October 1, 2026, a destroyed ship in SpaceCorps 2027 always came back at its company's base, and the flight back to the fight was the real cost of dying. Update 0.4.5 changed that.
-
-The death screen became "Choose where to respawn" with three rows: your base, the nearest portal and the spot where you died, on keys 1, 2 and 3. The base is always open. The portal locks for 3 minutes after you use it, the spot for 5, and the lock starts when you respawn that way, not when you die. The keys only work once the explosion is over, so a thumb resting on the hotbar's 1 does not pick a place by accident.
-
-A portal or spot respawn gives you up to 5 seconds of protection: lasers, rockets and blasts do nothing, nobody can lock on, and aliens drop you. It ends early when you fire.
-
-A place inside the black hole's radiation is moved out to the edge, so the spot choice cannot drop you back into it.
-
-Everything else stayed the same: no items lost and no cost.
-
-Which do you pick most, base, portal or spot?
-
-Picture: https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.5.jpg
-
-I work on the game.
-
-Notes: https://github.com/SpaceCorps/play/releases/tag/v0.4.5
-Steam: https://store.steampowered.com/app/2213580/
-Play: https://play.spacecorps.tech/
-Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.5.jpg</link><guid isPermaLink="false">reddit-0.4.5</guid><pubDate>Wed, 02 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.0.5, January: the browser prototype our space MMO grew out of</title><description>We are telling the story of SpaceCorps 2027 one release at a time, and it starts in a browser tab. Back on January 11, 2026, we shipped update 0.0.5 of our browser prototype, the game SpaceCorps 2027 was later rebuilt from.
 
 That release was the foundation. We wrote the real-time game loop and synced player positions over SignalR, so several pilots could share a map. Combat worked ship to ship and ship to alien, with damage, shields and ammo use, and aliens fought back when you shot them. You could jump through portals between maps, read your coordinates on a minimap, take quests, buy from a shop with item rarities, and fit your ship in a drag-and-drop hangar. There was a ranking, player statistics and an in-game wiki too.
