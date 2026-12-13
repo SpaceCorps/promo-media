@@ -2,6 +2,23 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Reddit</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Reddit</description>
+<item><title>0.5.10, November: our free space MMO made Davidski's Nightmare much harder, and the story catches up</title><description>This is the last post in our look back. Update 0.5.10 shipped on November 20, and with it the story has caught up with the game as it is now.
+
+The headline was Davidski's Nightmare getting much harder. Every ship of the gate deals 3 times the damage. Evil Davidski has 10 times the hull and shield, 5,500,000 hull and 6,600,000 shield. And he cannot be hurt at all while any golden ship lives. In 0.5.9 a fifth of the damage got through; that is gone, so you have to destroy the golden ships first. His rocket barrages now fire Dormant Lances, the homing rockets that follow you.
+
+The same update gave the clan dungeons a third Phantom's Lance illusion, added an emote wheel (hold N), personal loot crates for groups, and a 25 % chance for a Forge tier-up to put a free buff into an empty socket.
+
+Thanks for reading along from the browser prototype to here.
+
+Which part of the whole story would you like us to go back and improve?
+
+Picture: https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.10.jpg
+
+I work on the game.
+Notes: https://github.com/SpaceCorps/play/releases/tag/v0.5.10
+Steam: https://store.steampowered.com/app/2213580/
+Play: https://play.spacecorps.tech/
+Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.10.jpg</link><guid isPermaLink="false">reddit-0.5.10</guid><pubDate>Sun, 13 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.5.7, November: our free space MMO added the Miyuki, a support ship in five levels</title><description>Back in November, update 0.5.7 added the Miyuki, a ship made for keeping other pilots alive. You research it in the Skylab after the Paragon, build level I in the Assembly, and then turn that same ship into level II, III, IV and V. Its fit and everything installed stay on it, and a level cannot be skipped or bought.
 
 Its tools are links. Channel Heal, from level II, ties you to a friendly ship of your group or company within 1,200 units, and for 5 s that ship gets 50,000 hull a second. Channel Shield links to a friend's shield the same way. Its Heal Pod also lasts 7.5 s instead of 5 s.
@@ -157,24 +174,6 @@ Notes: https://github.com/SpaceCorps/play/releases/tag/v0.4.11
 Steam: https://store.steampowered.com/app/2213580/
 Play: https://play.spacecorps.tech/
 Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/v0.4.11/promo-9x16.mp4</link><guid isPermaLink="false">reddit-0.4.11</guid><pubDate>Fri, 04 Dec 2026 10:00:00 +0100</pubDate></item>
-<item><title>0.4.8, October: the Dormant Swarm, a boss group that roams the PvP sectors of our free space MMO</title><description>We posted this fight in our Discord on October 3, 2026, the day update 0.4.8 put three swarms of alien bosses on the map. This one is the Dormant Swarm.
-
-It is a Dormant Force, built like a Wraith with 324,000 hull and lasers three times a typical fit's, and two Dormant Pulses built like Paragons. They sleep until they are hit. Then every member within 1,500 units joins against the first pilot who shot, and each fires a straight rocket every 5 seconds.
-
-They also travel. The swarm stays 8 to 15 minutes on one Danger Sector, then flies to a gate and jumps through it as a pilot does. Keep it under fire and it stays where it is, or jump after it. Every pilot in the world gets a chat line when it appears and every hour it lives, and a violet marker shows its sector.
-
-Our model said the smallest group that wins in Alpha is 4 pilots on x2 ammo, and one pilot alone never does.
-
-How many pilots do you bring when you go after it?
-
-Video: https://github.com/SpaceCorps/promo-media/releases/download/v0.4.8/promo-9x16.mp4
-
-I work on the game.
-
-Notes: https://github.com/SpaceCorps/play/releases/tag/v0.4.8
-Steam: https://store.steampowered.com/app/2213580/
-Play: https://play.spacecorps.tech/
-Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/v0.4.8/promo-9x16.mp4</link><guid isPermaLink="false">reddit-0.4.8</guid><pubDate>Thu, 03 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.0.5, January: the browser prototype our space MMO grew out of</title><description>We are telling the story of SpaceCorps 2027 one release at a time, and it starts in a browser tab. Back on January 11, 2026, we shipped update 0.0.5 of our browser prototype, the game SpaceCorps 2027 was later rebuilt from.
 
 That release was the foundation. We wrote the real-time game loop and synced player positions over SignalR, so several pilots could share a map. Combat worked ship to ship and ship to alien, with damage, shields and ammo use, and aliens fought back when you shot them. You could jump through portals between maps, read your coordinates on a minimap, take quests, buy from a shop with item rarities, and fit your ship in a drag-and-drop hangar. There was a ranking, player statistics and an in-game wiki too.
