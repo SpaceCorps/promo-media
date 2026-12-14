@@ -57,7 +57,8 @@ def main():
     due = sorted((p for p in posts if when(p) <= now), key=when, reverse=True)[:30]
 
     def items(sel, title, desc):
-        out = [{"version": p["version"], "url": p["media_url"], "when": when(p), "title": title(p), "description": desc(p)}
+        # the guid's name: the post's own id (several posts of one release), else its version (the history series)
+        out = [{"version": p.get("id") or p["version"], "url": p["media_url"], "when": when(p), "title": title(p), "description": desc(p)}
                for p in due if sel(p)]
         # one sample at the bottom, dated before the series: Zapier needs an item to set a Zap up, and a Zap never
         # posts the items that were already in its feed when it was switched on
