@@ -172,24 +172,6 @@ Notes: https://github.com/SpaceCorps/play/releases/tag/v0.4.17
 Steam: https://store.steampowered.com/app/2213580/
 Play: https://play.spacecorps.tech/
 Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/v0.4.17/promo-9x16.mp4</link><guid isPermaLink="false">reddit-0.4.17</guid><pubDate>Sun, 06 Dec 2026 10:00:00 +0100</pubDate></item>
-<item><title>0.4.14, October: our free space MMO got a research queue of five technologies</title><description>Back in October we shipped update 0.4.14, and research stopped waiting for you to come back.
-
-Before it, you had to come back to the Research Centre every time a technology finished. In 0.4.14 you could queue up to five. Press Queue on a technology while another one is researched, the tree shows order numbers, and each one starts by itself at the exact moment the one before it finishes, even while you are away. Nothing is paid when you queue, and a chain goes in order because each prerequisite must be researched, under way or queued ahead of it.
-
-The clip is from a later build than that release, so it shows the queue as it plays now.
-
-The same update added an asteroid mission at every level from 1 to 8, a badge for missions and Challenges you can accept, Roman numerals on every item name, and dropped x1 ammo to 5 Credits in the Shop.
-
-What do you queue first when you log off for the night?
-
-Video: https://github.com/SpaceCorps/promo-media/releases/download/v0.4.14/promo-9x16.mp4
-
-I work on the game.
-
-Notes: https://github.com/SpaceCorps/play/releases/tag/v0.4.14
-Steam: https://store.steampowered.com/app/2213580/
-Play: https://play.spacecorps.tech/
-Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/v0.4.14/promo-9x16.mp4</link><guid isPermaLink="false">reddit-0.4.14</guid><pubDate>Sat, 05 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.0.5, January: the browser prototype our space MMO grew out of</title><description>We are telling the story of SpaceCorps 2027 one release at a time, and it starts in a browser tab. Back on January 11, 2026, we shipped update 0.0.5 of our browser prototype, the game SpaceCorps 2027 was later rebuilt from.
 
 That release was the foundation. We wrote the real-time game loop and synced player positions over SignalR, so several pilots could share a map. Combat worked ship to ship and ship to alien, with damage, shields and ammo use, and aliens fought back when you shot them. You could jump through portals between maps, read your coordinates on a minimap, take quests, buy from a shop with item rarities, and fit your ship in a drag-and-drop hangar. There was a ranking, player statistics and an in-game wiki too.
