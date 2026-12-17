@@ -175,22 +175,6 @@ Notes: https://github.com/SpaceCorps/play/releases/tag/v0.4.20
 Steam: https://store.steampowered.com/app/2213580/
 Play: https://play.spacecorps.tech/
 Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/v0.4.20/promo-9x16.mp4</link><guid isPermaLink="false">reddit-0.4.20</guid><pubDate>Mon, 07 Dec 2026 10:00:00 +0100</pubDate></item>
-<item><title>0.4.17, October: the Danger Sector update woke a lost civilisation's machines in our free space MMO</title><description>Back on October 9 we shipped update 0.4.17, the Danger Sector update. When a season reaches day 11, the Tech Surge, the machines of a lost civilisation wake up.
-
-The clip is from that day: we posted it in our Discord to warn pilots that some sectors of DS-4 were taken. The top-left corner of DS-4 became the Dormant Swamp. A N.I.K.E. every 2 seconds, a N.U.K.E. every 5 seconds and two laser turrets of about 50,000 a hit fire at every ship they see within 4,300 units. None of them sees a cloaked ship. Five Inert Masses and two patrolling Voids live there, and The Unwakened sleeps in the middle with 10 million hull and 10 million shield.
-
-The same update put a pulsar and a giant excavator on DS-1, DS-2 and DS-3, which mines Thulium and rare ore when you fuel it with Dark Matter, and calls Slumbering Voids while it runs.
-
-Did you ever try to cross the swamp cloaked?
-
-Video: https://github.com/SpaceCorps/promo-media/releases/download/v0.4.17/promo-9x16.mp4
-
-I work on the game.
-
-Notes: https://github.com/SpaceCorps/play/releases/tag/v0.4.17
-Steam: https://store.steampowered.com/app/2213580/
-Play: https://play.spacecorps.tech/
-Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/v0.4.17/promo-9x16.mp4</link><guid isPermaLink="false">reddit-0.4.17</guid><pubDate>Sun, 06 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.0.5, January: the browser prototype our space MMO grew out of</title><description>We are telling the story of SpaceCorps 2027 one release at a time, and it starts in a browser tab. Back on January 11, 2026, we shipped update 0.0.5 of our browser prototype, the game SpaceCorps 2027 was later rebuilt from.
 
 That release was the foundation. We wrote the real-time game loop and synced player positions over SignalR, so several pilots could share a map. Combat worked ship to ship and ship to alien, with damage, shields and ammo use, and aliens fought back when you shot them. You could jump through portals between maps, read your coordinates on a minimap, take quests, buy from a shop with item rarities, and fit your ship in a drag-and-drop hangar. There was a ranking, player statistics and an in-game wiki too.
