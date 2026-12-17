@@ -2,6 +2,13 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Instagram photos</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Instagram photos</description>
+<item><title>0.5.12</title><description>The biggest map in SpaceCorps 2027 is also the darkest
+DV-1, The Hollow Reach, is 128,000 by 72,000 units: 16 times the area of a Danger Sector.
+You see a cone of 1,400 units ahead and a halo of 350 around you.
+Everything else stays black until a light finds it.
+Free on Steam, link in bio.
+
+#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/np-0.5.12/card-deep-void-size.jpg</link><guid isPermaLink="false">instagram-photos-card-deep-void-size</guid><pubDate>Thu, 17 Dec 2026 15:00:00 +0100</pubDate></item>
 <item><title>0.5.16</title><description>Practice, ranked, or just chaos: the Arena has all three
 Update 0.5.16 adds a PvP Arena to SpaceCorps 2027, entered from the station.
 Competitive is a rated 1 v 1 and 3 v 3 queue from level 8. Arcade has Last Ship Flying for 16 pilots.
@@ -92,12 +99,6 @@ In 0.4.17 the pulsars and giant excavators showed only after you logged in again
 From 0.4.18 they appear the moment you jump in through a gate.
 Free on Steam, link in bio.
 #spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.18.jpg</link><guid isPermaLink="false">instagram-photos-0.4.18</guid><pubDate>Sun, 06 Dec 2026 15:00:00 +0100</pubDate></item>
-<item><title>0.4.16</title><description>Starting a war is easy. Ending one takes both clans
-Back in October 2026, update 0.4.16 made clan wars end only by consent.
-Your leader asks for peace, the other clan accepts or declines, and a request lasts 24 hours.
-A decline means a wait of 1 hour before asking again.
-Free on Steam, link in bio.
-#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.16.jpg</link><guid isPermaLink="false">instagram-photos-0.4.16</guid><pubDate>Sat, 05 Dec 2026 20:00:00 +0100</pubDate></item>
 <item><title>0.0.5</title><description>Before SpaceCorps 2027, there was a browser game
 Back on January 11, 2026, update 0.0.5 of our browser prototype laid the foundation.
 Ship combat against players and aliens, portal jumps, a minimap, quests, a shop and a drag-and-drop hangar.
