@@ -2,6 +2,25 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Reddit</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Reddit</description>
+<item><title>0.5.12: the Radiation Donut, the clan dungeon Warlord's three-ring ability in our free space MMO</title><description>The Warlord at the end of our clan dungeons has an ability that the owner asked for by name: the Radiation Donut.
+
+It makes three concentric ring zones around the boss. They light from the boss outward, 1 to 2 seconds apart, and each one burns 8 % of your maximum hull a second while it is lit. How long a ring stays lit depends on the stage: 2, 3 or 4.5 seconds. The rings can burn at the same time, and the ability has a cooldown of 75 seconds.
+
+The Warlord also has a ladder now, like 22 other named bosses: three steps at 100, 66 and 33 % of his hull, each with its own move and its own line. In our model the Warlord fight runs about 5 % longer than before, 3.7 to 3.9 minutes for a party of five in Alpha.
+
+An honest note: these numbers come from the model and tests, and at release the Warlord's abilities had not been tried against real clan crews.
+
+The picture shows the rings drawn on an open map so they are easy to see.
+
+How does your group handle the rings: run out past the last one, or wait for the gaps?
+
+Video: https://github.com/SpaceCorps/promo-media/releases/download/np-0.5.12/warlord-donut.mp4
+
+I work on the game.
+Notes: https://github.com/SpaceCorps/play/releases/tag/v0.5.12
+Steam: https://store.steampowered.com/app/2213580/
+Play: https://play.spacecorps.tech/
+Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/np-0.5.12/warlord-donut.mp4</link><guid isPermaLink="false">reddit-warlord-donut</guid><pubDate>Thu, 17 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.5.12: every world builds its own Void Gate in Danger Sector 4 of our free space MMO, and it leads into the Deep Void</title><description>The Deep Void is reached through one door: the Void Gate in Danger Sector 4. Each world builds its own, and the frame only goes up after that world's first Unwakened kill of the season opens the Threshold in the corner of the sector.
 
 The gate needs 20 Dark Matter Plates and 200,000 Thulium. Any pilot can put in any amount, in any order, and nothing is refunded. Once both are full it builds for 24 hours in five stages: Anchors, Lower arc, Struts, Crown, Ignition. Extra Thulium speeds it up more and more steeply, down to 20 minutes with 1,000,000 put in.
