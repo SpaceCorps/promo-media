@@ -2,6 +2,11 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Instagram photos</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Instagram photos</description>
+<item><title>0.5.16</title><description>Play as you always do and the Pass fills up on its own
+Update 0.5.16 starts a Season Pass in SpaceCorps 2027: 30 levels of 100 Pass points each.
+Three lanes, Free, Hangar and Nebula, and it starts over every season.
+Free on Steam, link in bio.
+#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/np-0.5.16/card-season-pass.jpg</link><guid isPermaLink="false">instagram-photos-card-season-pass</guid><pubDate>Fri, 18 Dec 2026 15:00:00 +0100</pubDate></item>
 <item><title>0.5.12</title><description>The biggest map in SpaceCorps 2027 is also the darkest
 DV-1, The Hollow Reach, is 128,000 by 72,000 units: 16 times the area of a Danger Sector.
 You see a cone of 1,400 units ahead and a halo of 350 around you.
@@ -87,12 +92,6 @@ Credits, Thulium and every material come back, no fee.
 Only the time the job had run is lost.
 Free on Steam, link in bio.
 #spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.23.jpg</link><guid isPermaLink="false">instagram-photos-0.4.23</guid><pubDate>Tue, 08 Dec 2026 10:00:00 +0100</pubDate></item>
-<item><title>0.4.19</title><description>Hide behind a rock and it takes the hit
-Back in October 2026, update 0.4.19 turned asteroids into cover.
-A laser or rocket whose line runs through an asteroid hits the asteroid instead.
-A shot fired from inside one is swallowed by it.
-Free on Steam, link in bio.
-#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.19.jpg</link><guid isPermaLink="false">instagram-photos-0.4.19</guid><pubDate>Sun, 06 Dec 2026 20:00:00 +0100</pubDate></item>
 <item><title>0.0.5</title><description>Before SpaceCorps 2027, there was a browser game
 Back on January 11, 2026, update 0.0.5 of our browser prototype laid the foundation.
 Ship combat against players and aliens, portal jumps, a minimap, quests, a shop and a drag-and-drop hangar.
