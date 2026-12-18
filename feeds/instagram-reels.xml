@@ -2,6 +2,12 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Instagram Reels</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Instagram Reels</description>
+<item><title>0.5.11</title><description>The ship you start in has a design of its own
+The Protosaur is the fourteenth ship design, made from the Protos.
++5 hull plate slots, +1 laser slot, +30 base speed and +50% rocket damage, with Blink and Chameleon.
+Converting costs 50,000 Thulium and 8 Dark Matter Plates, and it cannot be undone.
+Free on Steam, link in bio.
+#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #spaceships #freetoplay</description><link>https://github.com/SpaceCorps/promo-media/releases/download/np-0.5.11/protosaur.mp4</link><guid isPermaLink="false">instagram-reels-protosaur</guid><pubDate>Fri, 18 Dec 2026 20:00:00 +0100</pubDate></item>
 <item><title>0.5.11</title><description>The blast is only the first part of a N.U.K.E.
 Where it goes off it leaves a radiation zone the size of its blast, 1,013 units.
 For 15 seconds every ship inside loses 5% of its maximum hull a second, straight from the hull.
@@ -73,12 +79,6 @@ Scan with the Radar, fit engines and lasers, pick a cell and Depart.
 The trip runs on the server's clock, also while you are logged out.
 Free on Steam, link in bio.
 #spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/v0.4.21/promo-9x16.mp4</link><guid isPermaLink="false">instagram-reels-0.4.21</guid><pubDate>Mon, 07 Dec 2026 15:00:00 +0100</pubDate></item>
-<item><title>0.4.20</title><description>Twice the Thulium from every excavator run
-Back in October 2026, update 0.4.20 doubled what the giant excavators lay.
-A run of Thulium in Alpha went from 4,821 to 9,643.
-The Star System map started marking every excavator in its state's colour.
-Free on Steam, link in bio.
-#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/v0.4.20/promo-9x16.mp4</link><guid isPermaLink="false">instagram-reels-0.4.20</guid><pubDate>Mon, 07 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.0.10</title><description>Damage, shield, luck, each on its own timer
 Back on January 17, 2026, update 0.0.10 of our browser prototype reworked boosters.
 Sealed boosters, custom shortcuts to fire them, and a panel that counted every one down. Recorded at the time.
