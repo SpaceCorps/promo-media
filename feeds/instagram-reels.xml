@@ -2,6 +2,12 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Instagram Reels</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Instagram Reels</description>
+<item><title>0.5.14</title><description>Your station is the menu
+Home is your Skylab, full-window, with a few solid cards at the left.
+The sidebar has 8 rows instead of 20, and pages that belong together are tabs of one row.
+One big Play button flies your ship out of its bay.
+Free on Steam, link in bio.
+#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #rustlang</description><link>https://github.com/SpaceCorps/promo-media/releases/download/np-0.5.14/np-home.mp4</link><guid isPermaLink="false">instagram-reels-np-home</guid><pubDate>Sat, 19 Dec 2026 20:00:00 +0100</pubDate></item>
 <item><title>0.5.12</title><description>This boss is about 10,000 units long
 The Leviathan roams the Silent Expanse of the Deep Void in SpaceCorps 2027.
 Head, 40 segments and a tail: 42 parts, each with its own hull and shield.

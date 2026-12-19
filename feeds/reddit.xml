@@ -178,23 +178,6 @@ Notes: https://github.com/SpaceCorps/play/releases/tag/v0.4.26
 Steam: https://store.steampowered.com/app/2213580/
 Play: https://play.spacecorps.tech/
 Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/v0.4.26/promo-9x16.mp4</link><guid isPermaLink="false">reddit-0.4.26</guid><pubDate>Wed, 09 Dec 2026 10:00:00 +0100</pubDate></item>
-<item><title>0.4.23, October: our free space MMO let you cancel a queued craft and get everything back</title><description>Back in October we shipped update 0.4.23, and it let you take back a craft you queued by mistake.
-
-Every running or waiting job in the Production Queue and the P.E.T. Cradle got a cross. Press it, then press again within three seconds to confirm. Everything comes back with no fee: the Credits, the Thulium, every unit of every material, and for an upgrade the very same piece with its tier and its buffs. The jobs behind it move up, and only the time the job had run is lost.
-
-A job queued before the update had no receipt, so a cancel gave back what its recipe cost at that moment. A Master Drone job queued before the update could not be cancelled at all and simply finished.
-
-0.4.23 also redrew the station as floating islands, added 19 Pilot technologies and the Auto-Rocket CPU, made asteroids solid so ships stop at them, and cut the data stream by 98 % for a 0.4.23 game.
-
-What was the craft you most wished you could take back before this?
-
-Picture: https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.23.jpg
-
-I work on the game.
-Notes: https://github.com/SpaceCorps/play/releases/tag/v0.4.23
-Steam: https://store.steampowered.com/app/2213580/
-Play: https://play.spacecorps.tech/
-Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.4.23.jpg</link><guid isPermaLink="false">reddit-0.4.23</guid><pubDate>Tue, 08 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.0.5, January: the browser prototype our space MMO grew out of</title><description>We are telling the story of SpaceCorps 2027 one release at a time, and it starts in a browser tab. Back on January 11, 2026, we shipped update 0.0.5 of our browser prototype, the game SpaceCorps 2027 was later rebuilt from.
 
 That release was the foundation. We wrote the real-time game loop and synced player positions over SignalR, so several pilots could share a map. Combat worked ship to ship and ship to alien, with damage, shields and ammo use, and aliens fought back when you shot them. You could jump through portals between maps, read your coordinates on a minimap, take quests, buy from a shop with item rarities, and fit your ship in a drag-and-drop hangar. There was a ranking, player statistics and an in-game wiki too.
