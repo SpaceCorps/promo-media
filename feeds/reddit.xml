@@ -2,6 +2,25 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Reddit</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Reddit</description>
+<item><title>0.5.12: the Leviathan, a worm boss of 42 parts that breaks into living pieces in our free space MMO</title><description>The Leviathan is one of the three bosses of the Deep Void. It roams the Silent Expanse, the open dark with no walls, and you find it the way you find everything there: with a light.
+
+It is a worm about 10,000 units long. The body hurts every ship it passes through, and its 40 segments fire lasers. Each of its 42 parts (head, 40 segments, tail) has its own hull and shield. The head holds a fifth of the total, the segments together two thirds and the tail two fifteenths.
+
+A dead part cuts the worm, and the pieces go on fighting on their own. It is still one boss with one kill, paid when the last part dies, and it comes back about 8 hours later. It drops 2 to 4 Dark Matter Plates, which the Void Gate needs, and the Leviathan Scale that goes into the Organic Scanner II.
+
+Like every creature of the Deep Void, its shield takes 90 % of a hit, so penetration pays.
+
+One caveat from the notes: the Guide's Vitals page shows the head's numbers only, not the whole worm's.
+
+Do you cut the worm early and fight the pieces, or go for the head first?
+
+Video: https://github.com/SpaceCorps/promo-media/releases/download/np-0.5.12/dv-leviathan.mp4
+
+I work on the game.
+Notes: https://github.com/SpaceCorps/play/releases/tag/v0.5.12
+Steam: https://store.steampowered.com/app/2213580/
+Play: https://play.spacecorps.tech/
+Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/np-0.5.12/dv-leviathan.mp4</link><guid isPermaLink="false">reddit-dv-leviathan</guid><pubDate>Sat, 19 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.5.11: in our free space MMO the N.U.K.E. leaves a 15 second radiation zone that burns the hull</title><description>Since 0.5.11 a N.U.K.E. does two things. The blast hits once, and then it leaves a radiation zone where it went off: a ring of the blast's own size, 1,013 units, that stays for 15 seconds.
 
 Inside the ring every ship loses 5% of its maximum hull a second, the same at the edge as in the middle, and straight from the hull: a shield soaks none of it. A Protos loses 400 hull points a second there, a Wraith 12,800. A ship that stays in one zone for all 15 seconds loses three quarters of its hull and never all of it. Zones add up: two overlapping N.U.K.E. zones are 10% a second.
