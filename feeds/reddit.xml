@@ -2,6 +2,25 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Reddit</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Reddit</description>
+<item><title>0.5.12: the Throat's door in our free space MMO, a crystal wall that opens for each pilot at step 9 of the Lost Expedition</title><description>The Deep Void has one region you cannot just fly into. The Throat is sealed by a wall of living crystal, and it opens one way only.
+
+The key is the Lost Expedition, a quest chain of ten steps that you take at Mission Control in Last Light. It is permanent, like the Signals, so it is not lost at a wipe. It starts with First Light and ends at the Listener. Each step pays 1,590,000 Credits and 11,900 Thulium at Alpha's rate, twice that in Beta and three times in Gamma.
+
+At step 9 the wall opens for you alone. For a pilot who has not reached that step, it stays shut. That makes the Throat a place you arrive at on your own progress, even when you fly with a group.
+
+The Throat itself is small and dark: 2 Lanterns, no Bloom, and the Listener, the chain's last step, waiting inside.
+
+The clip is the moment the crystal breaks up in front of the ship.
+
+How far along the Lost Expedition are you, and which step held you up longest?
+
+Video: https://github.com/SpaceCorps/promo-media/releases/download/np-0.5.12/dv-throat.mp4
+
+I work on the game.
+Notes: https://github.com/SpaceCorps/play/releases/tag/v0.5.12
+Steam: https://store.steampowered.com/app/2213580/
+Play: https://play.spacecorps.tech/
+Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/np-0.5.12/dv-throat.mp4</link><guid isPermaLink="false">reddit-dv-throat</guid><pubDate>Sun, 20 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.5.12: the Leviathan, a worm boss of 42 parts that breaks into living pieces in our free space MMO</title><description>The Leviathan is one of the three bosses of the Deep Void. It roams the Silent Expanse, the open dark with no walls, and you find it the way you find everything there: with a light.
 
 It is a worm about 10,000 units long. The body hurts every ship it passes through, and its 40 segments fire lasers. Each of its 42 parts (head, 40 segments, tail) has its own hull and shield. The head holds a fifth of the total, the segments together two thirds and the tail two fifteenths.
