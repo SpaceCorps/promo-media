@@ -180,23 +180,6 @@ Notes: https://github.com/SpaceCorps/play/releases/tag/v0.5.1
 Steam: https://store.steampowered.com/app/2213580/
 Play: https://play.spacecorps.tech/
 Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.1.jpg</link><guid isPermaLink="false">reddit-0.5.1</guid><pubDate>Thu, 10 Dec 2026 10:00:00 +0100</pubDate></item>
-<item><title>0.4.26, October: our free space MMO added five containers you can only earn</title><description>Back in October, update 0.4.26 rebuilt the Universe Wipe and added the things it pays out. One of them was a set of five containers: Specimen Vault, Foundry Crucible, Chroma Archive, Survey Canister and Reagent Rack.
-
-We set two rules for them from the start. They are earned, never sold, and bound to your account. And the odds are printed on the Containers page and in the wiki, with every opening recorded together with its seed. You get them from your rank at the wipe, from the daily rewards calendar, from achievements and from administrators.
-
-The same update added 40 achievements with 32 titles and a calendar of 29 daily tiles for each season, so there were plenty of ways to collect a few before the wipe.
-
-The clip is the one we posted in our Discord that week: opening containers one after another and seeing what comes out of each.
-
-Which of the five do you open first when you have a stack?
-
-Video: https://github.com/SpaceCorps/promo-media/releases/download/v0.4.26/promo-9x16.mp4
-
-I work on the game.
-Notes: https://github.com/SpaceCorps/play/releases/tag/v0.4.26
-Steam: https://store.steampowered.com/app/2213580/
-Play: https://play.spacecorps.tech/
-Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/v0.4.26/promo-9x16.mp4</link><guid isPermaLink="false">reddit-0.4.26</guid><pubDate>Wed, 09 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.0.5, January: the browser prototype our space MMO grew out of</title><description>We are telling the story of SpaceCorps 2027 one release at a time, and it starts in a browser tab. Back on January 11, 2026, we shipped update 0.0.5 of our browser prototype, the game SpaceCorps 2027 was later rebuilt from.
 
 That release was the foundation. We wrote the real-time game loop and synced player positions over SignalR, so several pilots could share a map. Combat worked ship to ship and ship to alien, with damage, shields and ammo use, and aliens fought back when you shot them. You could jump through portals between maps, read your coordinates on a minimap, take quests, buy from a shop with item rarities, and fit your ship in a drag-and-drop hangar. There was a ranking, player statistics and an in-game wiki too.
