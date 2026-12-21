@@ -2,6 +2,25 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Reddit</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Reddit</description>
+<item><title>0.5.12: the Listener, a crystal ear boss in our free space MMO that picks its targets by the Noise they make</title><description>The Listener is the last of the three Deep Void bosses, and the one you have to earn a way in to. It sits in the Throat, a region sealed by a wall of living crystal. The wall opens for you alone at step 9 of the Lost Expedition, and the Listener's kill is step 10.
+
+It is a large crystal ear, and it hears. Every volley and rocket fired near it adds Noise to the pilot who fired. At enough Noise it may pick you for a heavy beam. A wall, true light, a cloak or leaving its reach breaks the beam. Running dark for a while without a shot clears your Noise.
+
+Its range is counted to its middle, so lasers reach it only from close in. That pulls a laser pilot in close, where every shot is heard.
+
+The kill gives one Void Coordinates. The item itself changes nothing, but afterwards the DV-2 page reads "The Void Coordinates point here." It also drops a Listener Shard, a collectible for now.
+
+The game line in the clip, "I heard you.", is the Listener noticing the pilot.
+
+Do you go in with rockets and take the beam, or creep close on lasers?
+
+Video: https://github.com/SpaceCorps/promo-media/releases/download/np-0.5.12/dv-listener.mp4
+
+I work on the game.
+Notes: https://github.com/SpaceCorps/play/releases/tag/v0.5.12
+Steam: https://store.steampowered.com/app/2213580/
+Play: https://play.spacecorps.tech/
+Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/np-0.5.12/dv-listener.mp4</link><guid isPermaLink="false">reddit-dv-listener</guid><pubDate>Mon, 21 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.5.12: the Throat's door in our free space MMO, a crystal wall that opens for each pilot at step 9 of the Lost Expedition</title><description>The Deep Void has one region you cannot just fly into. The Throat is sealed by a wall of living crystal, and it opens one way only.
 
 The key is the Lost Expedition, a quest chain of ten steps that you take at Mission Control in Last Light. It is permanent, like the Signals, so it is not lost at a wipe. It starts with First Light and ends at the Listener. Each step pays 1,590,000 Credits and 11,900 Thulium at Alpha's rate, twice that in Beta and three times in Gamma.
