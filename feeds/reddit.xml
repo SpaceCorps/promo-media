@@ -184,23 +184,6 @@ Notes: https://github.com/SpaceCorps/play/releases/tag/v0.5.7
 Steam: https://store.steampowered.com/app/2213580/
 Play: https://play.spacecorps.tech/
 Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.7.jpg</link><guid isPermaLink="false">reddit-0.5.7</guid><pubDate>Sat, 12 Dec 2026 10:00:00 +0100</pubDate></item>
-<item><title>0.5.4, November: our free space MMO added a Pilot Skill Tree of 18 stats that survive every wipe</title><description>Back in November, update 0.5.4 brought the Pilot Skill Tree. It has 18 stats that level from 1 to 100 by what you do. Fighting trains Laser tech and Grit, picking up cargo trains Instinct, collecting from your Skylab trains Extraction, and so on. Nothing is spent and nothing is chosen.
-
-The levels belong to you, not to a ship, and they survive every wipe. A wipe takes a lot; these levels are something a pilot keeps.
-
-Everybody started at level 1 in every stat, and level 1 was not free. A laser did 80 % of its damage and hit 80 % of the time, and a rocket was a dud 20 % of the time. At level 100, Heft adds 10 % hull and Thruster theory 15 % speed.
-
-The same update grew the Galaxy Gates from one gate to six and added Mines and a Sell button in the Shop.
-
-Which skill did you notice levelling first?
-
-Picture: https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.4.jpg
-
-I work on the game.
-Notes: https://github.com/SpaceCorps/play/releases/tag/v0.5.4
-Steam: https://store.steampowered.com/app/2213580/
-Play: https://play.spacecorps.tech/
-Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.4.jpg</link><guid isPermaLink="false">reddit-0.5.4</guid><pubDate>Fri, 11 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.0.5, January: the browser prototype our space MMO grew out of</title><description>We are telling the story of SpaceCorps 2027 one release at a time, and it starts in a browser tab. Back on January 11, 2026, we shipped update 0.0.5 of our browser prototype, the game SpaceCorps 2027 was later rebuilt from.
 
 That release was the foundation. We wrote the real-time game loop and synced player positions over SignalR, so several pilots could share a map. Combat worked ship to ship and ship to alien, with damage, shields and ammo use, and aliens fought back when you shot them. You could jump through portals between maps, read your coordinates on a minimap, take quests, buy from a shop with item rarities, and fit your ship in a drag-and-drop hangar. There was a ranking, player statistics and an in-game wiki too.
