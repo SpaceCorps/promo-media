@@ -2,6 +2,25 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Reddit</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Reddit</description>
+<item><title>0.5.12: the Skylab's Museum in our free space MMO, where an alien's five body parts add up to +25 % damage against it</title><description>The Museum is the fifth page of the Skylab. Every alien kind that has an entry in the Traveler's Guide and can be destroyed has a row there with five body parts named after it: Claw, Eye, Hide, Core and Crest.
+
+Each part you have researched makes you deal more damage to that kind, in that tier: +7.5 %, +15 %, +18.3 %, +21.7 % and +25 % with one to five parts. It covers the ordinary aliens, swarms, the Unwakened, the Clan Wardens, the clan dungeon Warlord, the solo gate bosses, Davidski and every Deep Void creature except the Monster.
+
+Once you have opened a kind's entry with an Organic Scanner, a kill can drop a part you do not have in a box only you can take. You carry it to the Xenolab at Last Light and research it there; a part you only carry gives nothing. The Scanner I finds parts 1 and 2, and only the II finds parts 3 to 5.
+
+The chance depends on the group. A boss like the Warlord or Davidski drops a part 41.67 % of the time, an ordinary map alien about 1 %.
+
+The clip shows one pilot's page with the Unwakened complete at +25 %.
+
+Which kind are you collecting a full set for first?
+
+Video: https://github.com/SpaceCorps/promo-media/releases/download/np-0.5.12/np-museum.mp4
+
+I work on the game.
+Notes: https://github.com/SpaceCorps/play/releases/tag/v0.5.12
+Steam: https://store.steampowered.com/app/2213580/
+Play: https://play.spacecorps.tech/
+Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/np-0.5.12/np-museum.mp4</link><guid isPermaLink="false">reddit-np-museum</guid><pubDate>Wed, 23 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.5.12: building the Void Gate in our free space MMO draws waves that shoot the frame and set the build back</title><description>A world's Void Gate takes 24 hours to build once the Plates and Thulium are in, and it is not left alone for those hours.
 
 Every 2 hours of work, a wave of 9 Voids and 3 Sentinels comes and stands on a ring 1,100 units from the gate, and shoots it. While one of them is alive and in range, the build's work pauses and the gate loses work in proportion. A wave can take at most 30 minutes of work, and never below the start of the stage the frame is in. A wave ends when it has taken its share, when it is dead, or after 10 minutes.
