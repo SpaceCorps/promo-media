@@ -2,6 +2,12 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Instagram photos</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Instagram photos</description>
+<item><title>0.5.11</title><description>One button, 1,000 Materializer scans
+The Galaxy Gates' Materializer has a fifth multiplier, 1000x.
+One press scans 1,000 times for 100,000 Thulium, 100 a scan, and keeps the guarantee.
+It is charged in full or refused, never in part.
+Free on Steam, link in bio.
+#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay</description><link>https://github.com/SpaceCorps/promo-media/releases/download/np-0.5.11/card-materializer-1000x.jpg</link><guid isPermaLink="false">instagram-photos-card-materializer-1000x</guid><pubDate>Wed, 23 Dec 2026 15:00:00 +0100</pubDate></item>
 <item><title>0.5.14</title><description>Six clan dungeons a day
 A clan can open 6 dungeons a day instead of 3.
 Two groups can run two each and still have their paid clears.
@@ -56,11 +62,6 @@ Update 0.5.7 brought the Miyuki, a support ship in five levels.
 Channel Heal links to a friend within 1,200 units: 50,000 hull a second for 5 s.
 Free on Steam, link in bio.
 #spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.7.jpg</link><guid isPermaLink="false">instagram-photos-0.5.7</guid><pubDate>Sat, 12 Dec 2026 10:00:00 +0100</pubDate></item>
-<item><title>0.5.6</title><description>Back in November we gave lasers a way to miss less
-Update 0.5.6 added Laser Optics I to V, five craftable Extras.
-Each adds +2 to +10 points of laser hit chance, held at 100 %. Only the best one you fit counts.
-Free on Steam, link in bio.
-#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.6.jpg</link><guid isPermaLink="false">instagram-photos-0.5.6</guid><pubDate>Fri, 11 Dec 2026 20:00:00 +0100</pubDate></item>
 <item><title>0.0.5</title><description>Before SpaceCorps 2027, there was a browser game
 Back on January 11, 2026, update 0.0.5 of our browser prototype laid the foundation.
 Ship combat against players and aliens, portal jumps, a minimap, quests, a shop and a drag-and-drop hangar.
