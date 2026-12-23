@@ -186,23 +186,6 @@ Notes: https://github.com/SpaceCorps/play/releases/tag/v0.5.10
 Steam: https://store.steampowered.com/app/2213580/
 Play: https://play.spacecorps.tech/
 Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.10.jpg</link><guid isPermaLink="false">reddit-0.5.10</guid><pubDate>Sun, 13 Dec 2026 10:00:00 +0100</pubDate></item>
-<item><title>0.5.7, November: our free space MMO added the Miyuki, a support ship in five levels</title><description>Back in November, update 0.5.7 added the Miyuki, a ship made for keeping other pilots alive. You research it in the Skylab after the Paragon, build level I in the Assembly, and then turn that same ship into level II, III, IV and V. Its fit and everything installed stay on it, and a level cannot be skipped or bought.
-
-Its tools are links. Channel Heal, from level II, ties you to a friendly ship of your group or company within 1,200 units, and for 5 s that ship gets 50,000 hull a second. Channel Shield links to a friend's shield the same way. Its Heal Pod also lasts 7.5 s instead of 5 s.
-
-An honest note from the time: nobody had flown most of the update's numbers yet when it shipped, and we said so in the notes.
-
-The same update rebuilt the Forge around sockets and added 44 missions for levels 11 to 14.
-
-Would you fly support in a group, or do you always want the damage seat?
-
-Picture: https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.7.jpg
-
-I work on the game.
-Notes: https://github.com/SpaceCorps/play/releases/tag/v0.5.7
-Steam: https://store.steampowered.com/app/2213580/
-Play: https://play.spacecorps.tech/
-Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.7.jpg</link><guid isPermaLink="false">reddit-0.5.7</guid><pubDate>Sat, 12 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.0.5, January: the browser prototype our space MMO grew out of</title><description>We are telling the story of SpaceCorps 2027 one release at a time, and it starts in a browser tab. Back on January 11, 2026, we shipped update 0.0.5 of our browser prototype, the game SpaceCorps 2027 was later rebuilt from.
 
 That release was the foundation. We wrote the real-time game loop and synced player positions over SignalR, so several pilots could share a map. Combat worked ship to ship and ship to alien, with damage, shields and ammo use, and aliens fought back when you shot them. You could jump through portals between maps, read your coordinates on a minimap, take quests, buy from a shop with item rarities, and fit your ship in a drag-and-drop hangar. There was a ranking, player statistics and an in-game wiki too.
