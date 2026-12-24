@@ -2,6 +2,12 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Instagram photos</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Instagram photos</description>
+<item><title>0.5.15</title><description>Locked the wrong ship? You can undo it
+The card of a ship locked in the Transport Cache has an Unlock ship button.
+The ship, its gear, the bays and the cargo stay as they are.
+You can lock it again, or lock another ship, before the next season wipe.
+Free on Steam, link in bio.
+#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/np-0.5.15/card-ship-unlock.jpg</link><guid isPermaLink="false">instagram-photos-card-ship-unlock</guid><pubDate>Thu, 24 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.5.11</title><description>One button, 1,000 Materializer scans
 The Galaxy Gates' Materializer has a fifth multiplier, 1000x.
 One press scans 1,000 times for 100,000 Thulium, 100 a scan, and keeps the guarantee.
@@ -52,11 +58,6 @@ Back in November, update 0.5.9 added Davidski's Nightmare, a seventh Galaxy Gate
 12 waves of Evil ships, then Evil Davidski, who turns ANGRY at half his hull and plays his song.
 Free on Steam, link in bio.
 #spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.9.jpg</link><guid isPermaLink="false">instagram-photos-0.5.9</guid><pubDate>Sat, 12 Dec 2026 20:00:00 +0100</pubDate></item>
-<item><title>0.5.8</title><description>Back in November our aliens started wearing their rank
-Update 0.5.8 put a Greek letter in front of every alien's name.
-Beta is 1.5 times as tough and pays 2 times, Gamma 2 and 3, Delta 4 and 6.
-Free on Steam, link in bio.
-#spacegame #indiegame #indiedev #mmorpg #mmo #gamedev #pcgaming #scifi #freetoplay #spaceships</description><link>https://github.com/SpaceCorps/promo-media/releases/download/cards/card-v0.5.8.jpg</link><guid isPermaLink="false">instagram-photos-0.5.8</guid><pubDate>Sat, 12 Dec 2026 15:00:00 +0100</pubDate></item>
 <item><title>0.0.5</title><description>Before SpaceCorps 2027, there was a browser game
 Back on January 11, 2026, update 0.0.5 of our browser prototype laid the foundation.
 Ship combat against players and aliens, portal jumps, a minimap, quests, a shop and a drag-and-drop hangar.

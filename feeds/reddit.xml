@@ -2,6 +2,23 @@
 <rss version="2.0"><channel>
 <title>SpaceCorps promo: Reddit</title><link>https://github.com/SpaceCorps/promo-media</link>
 <description>SpaceCorps promo: Reddit</description>
+<item><title>0.5.15: in our free space MMO you can unlock a ship you locked in the Transport Cache</title><description>The Transport Cache lets you lock a ship so it keeps its gear through the season wipe. Until 0.5.15 that lock was final: only an admin could clear it, and a pilot who locked the wrong ship by mistake could not undo it.
+
+Now the card of a locked ship has an Unlock ship button, and a sheet that asks first. Unlocking takes the lock off and nothing else: the ship, its gear, the bays and the cargo stay as they are. From then on the ship stops keeping its gear through the wipe, unless you lock it again or it is your active ship. You can lock it again, or lock another ship, before the next season wipe.
+
+It is refused in flight, when no ship is locked, and while the wipe runs or your own wipe is still being finished. Every unlock writes a record for the admins with ids and numbers only, and an admin can still clear a lock for a pilot who is stuck.
+
+The wiki's Hangar and Wipe Timeline pages say the same in all 13 languages.
+
+Which ship do you keep in your Transport Cache?
+
+Picture: https://github.com/SpaceCorps/promo-media/releases/download/np-0.5.15/card-ship-unlock.jpg
+
+I work on the game.
+Notes: https://github.com/SpaceCorps/play/releases/tag/v0.5.15
+Steam: https://store.steampowered.com/app/2213580/
+Play: https://play.spacecorps.tech/
+Discord: https://discord.gg/VjW67tkrTb</description><link>https://github.com/SpaceCorps/promo-media/releases/download/np-0.5.15/card-ship-unlock.jpg</link><guid isPermaLink="false">reddit-card-ship-unlock</guid><pubDate>Thu, 24 Dec 2026 10:00:00 +0100</pubDate></item>
 <item><title>0.5.12: the Skylab's Museum in our free space MMO, where an alien's five body parts add up to +25 % damage against it</title><description>The Museum is the fifth page of the Skylab. Every alien kind that has an entry in the Traveler's Guide and can be destroyed has a row there with five body parts named after it: Claw, Eye, Hide, Core and Crest.
 
 Each part you have researched makes you deal more damage to that kind, in that tier: +7.5 %, +15 %, +18.3 %, +21.7 % and +25 % with one to five parts. It covers the ordinary aliens, swarms, the Unwakened, the Clan Wardens, the clan dungeon Warlord, the solo gate bosses, Davidski and every Deep Void creature except the Monster.
