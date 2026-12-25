@@ -87,13 +87,15 @@ for b in range(beats):
     if (b - round(drop / beat)) % 16 == 0: put(at, boom(), 0.7, 0, 0.3)
 if drop > 0:
     s = min(drop, 2 * bar); put(drop - s, riser(s), 0.5, 0, 0.4)
-put(0, boom(), 0.6, 0, 0.3)
+put(0, boom(), 0.6 if drop <= 0 else 0.25, 0, 0.3)
 
 # A room around it.
 m = int(1.8 * R); tail = rng.standard_normal((m, 2)) * np.exp(-np.arange(m) / R * 3.6)[:, None]
 size = n + m
 for c in range(2):
     mix[:, c] += 0.035 * np.fft.irfft(np.fft.rfft(wet[:, c], size) * np.fft.rfft(tail[:, c], size), size)[:n]
+# What builds up is quiet at first, so that the drop is felt.
+before = int(max(drop, 0) * R); mix[:before] *= np.linspace(0.45, 0.9, before)[:, None]
 mix = np.tanh(mix * 1.15); mix *= 0.89 / np.abs(mix).max()
 mix[-int(0.05 * R):] *= np.linspace(1, 0, int(0.05 * R))[:, None]
 with wave.open(a.out, "wb") as w:

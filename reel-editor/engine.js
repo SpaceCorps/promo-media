@@ -54,6 +54,7 @@
     cold: "contrast(1.12) saturate(0.82) brightness(0.97) hue-rotate(-6deg)",
     warm: "contrast(1.1) saturate(1.2) sepia(0.12)",
     punch: "contrast(1.18) saturate(1.22)",
+    bright: "contrast(1.1) saturate(1.25) brightness(1.28)",
     bleak: "contrast(1.25) saturate(0.45) brightness(0.92)",
     night: "contrast(1.15) saturate(0.9) brightness(1.25)",
   };

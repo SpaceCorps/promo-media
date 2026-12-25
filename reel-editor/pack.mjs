@@ -23,7 +23,7 @@ function pack(path) {
   const stem = basename(path, extname(path));
   const taken = new Set(packed.values());
   const film = /\.(mp4|mov|webm)$/i.test(path);
-  const wave = /\.wav$/i.test(path);
+  const wave = /\.(wav|ogg|flac|m4a)$/i.test(path);
   let name;
   for (let n = 0; !name || taken.has(name); n++) name = `media/${stem}${n || ""}${film ? ".mp4" : wave ? ".mp3" : extname(path)}`;
   if (film || wave) {

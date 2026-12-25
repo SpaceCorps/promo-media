@@ -103,6 +103,13 @@ const server = createServer((request, response) => {
 await new Promise((ready) => server.listen(0, "127.0.0.1", ready));
 
 const { chromium } = require("playwright");
+/** How many dB bring it to -14 LUFS, as loud as the apps play everything else; quiet parts stay quiet. */
+function louder(samples) {
+  const said = spawnSync("ffmpeg", ["-hide_banner", "-nostats", "-f", "s16le", "-ar", "48000", "-ac", "2", "-i", samples, "-af", "ebur128", "-f", "null", "-"]);
+  const loud = Number(String(said.stderr).match(/I:\s+(-?[\d.]+) LUFS(?![\s\S]*I:)/)?.[1]);
+  return loud > -60 ? -14 - loud : 0;
+}
+
 const browser = await chromium.launch();
 try {
   const page = await browser.newPage();
@@ -165,8 +172,7 @@ try {
       "-f", "s16le", "-ar", "48000", "-ac", "2", "-i", sound,
       "-vf", "scale=in_range=full:out_range=tv,format=yuv420p", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
       "-maxrate", "14M", "-bufsize", "20M", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
-      // As loud as the apps play everything else.
-      "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+      "-af", `volume=${louder(sound)}dB,aresample=192000,alimiter=limit=0.75:attack=1:level=false,aresample=48000`, "-c:a", "aac", "-b:a", "256k", "-ar", "48000",
       "-movflags", "+faststart", "-shortest", result], { stdio: ["pipe", "inherit", "inherit"] });
     const finished = new Promise((done) => video.on("close", done));
     for (const [i, t] of times.entries()) {

@@ -29,7 +29,7 @@ Paths in `media` count from the project file. Clips stand one after the other; c
 
 | Part | Fields besides `src`, `in`, `len` |
 |---|---|
-| clip | `speed`, or `ramp: [2, 0.4]` from fast to slow; `zoom` a number or `[from, to]`; `pan: [[x, y], [x, y]]`; `flip`; `shake` 0 to 2; `fade` to black at its end; `grade` none, cold, warm, punch, bleak, night; `enter` cut, punch, whip, whip-up, slam, flash |
+| clip | `speed`, or `ramp: [2, 0.4]` from fast to slow; `zoom` a number or `[from, to]`; `pan: [[x, y], [x, y]]`; `flip`; `shake` 0 to 2; `fade` to black at its end; `grade` none, cold, warm, punch, bright, bleak, night; `enter` cut, punch, whip, whip-up, slam, flash |
 | text | `style`: **pop** big words one by one, **box** white feed captions, **stamp** slammed on (`turn`), **count** a number `from`-`to` within `run` seconds, **tag** a small label, **title** the last card with `sub`. Also `x`, `y`, `size`, `color`, `stay` (no fade at the end). `*word*` takes the accent colour |
 | sound | `gain`, `rate`, `loop`, `fadeIn`, `fade`, `duck` 0 to 1: how far the music gives way, for `duckLen` seconds |
 
