@@ -1,0 +1,369 @@
+{
+ "title": "It's just one zombie",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "bpm": 120,
+ "grade": "punch",
+ "vignette": 0.4,
+ "theme": {
+  "accent": "#ff3b2f"
+ },
+ "media": {
+  "solo": "footage/solo.mp4",
+  "rise": "footage/rise.mp4",
+  "drone": "footage/drone.mp4",
+  "faces": "footage/faces.mp4",
+  "snow": "footage/snow.mp4",
+  "storm": "footage/storm.mp4",
+  "shot": "footage/shot.mp4",
+  "around-thunder-near-1": "media/around-thunder-near-1.ogg",
+  "around-wind-strong-1": "media/around-wind-strong-1.ogg",
+  "chase": "media/chase.wav",
+  "dead-growl-1": "media/dead-growl-1.ogg",
+  "dead-growl-3": "media/dead-growl-3.ogg",
+  "dead-moan-1": "media/dead-moan-1.ogg",
+  "dead-moan-5": "media/dead-moan-5.ogg",
+  "dead-scream-1": "media/dead-scream-1.ogg",
+  "dead-snarl-1": "media/dead-snarl-1.ogg",
+  "door-breaks-1": "media/door-breaks-1.ogg",
+  "door-creak-1": "media/door-creak-1.ogg",
+  "door-flat-open-1": "media/door-flat-open-1.ogg",
+  "door-hit-wood-1": "media/door-hit-wood-1.ogg",
+  "door-hit-wood-2": "media/door-hit-wood-2.ogg",
+  "door-outer-open-1": "media/door-outer-open-1.ogg",
+  "dread": "media/dread.wav",
+  "gun-dry-1": "media/gun-dry-1.ogg",
+  "gun-dry-2": "media/gun-dry-2.ogg",
+  "horde-few-1": "media/horde-few-1.ogg",
+  "horde-many-1": "media/horde-many-1.ogg",
+  "horde-many-2": "media/horde-many-2.ogg",
+  "horde-steps-1": "media/horde-steps-1.ogg",
+  "search-cloth-1": "media/search-cloth-1.ogg",
+  "search-cupboard-1": "media/search-cupboard-1.ogg",
+  "search-drawer-1": "media/search-drawer-1.ogg",
+  "search-fridge-1": "media/search-fridge-1.ogg",
+  "search-metal-1": "media/search-metal-1.ogg",
+  "search-put-hard-1": "media/search-put-hard-1.ogg",
+  "search-tins-1": "media/search-tins-1.ogg",
+  "search-zip-1": "media/search-zip-1.ogg",
+  "shot-pistol-1": "media/shot-pistol-1.ogg",
+  "shot-pistol-2": "media/shot-pistol-2.ogg",
+  "shot-tail-street-1": "media/shot-tail-street-1.ogg",
+  "town-bell-1": "media/town-bell-1.ogg"
+ },
+ "clips": [
+  {
+   "src": "solo",
+   "in": 0.2,
+   "len": 2,
+   "zoom": [
+    1,
+    1.06
+   ]
+  },
+  {
+   "src": "solo",
+   "in": 2.2,
+   "len": 0.5,
+   "zoom": [
+    1.5,
+    1.6
+   ],
+   "enter": "punch"
+  },
+  {
+   "src": "rise",
+   "in": 0.1,
+   "len": 4,
+   "speed": 1.1,
+   "enter": "slam"
+  },
+  {
+   "src": "drone",
+   "in": 0.1,
+   "len": 1.5,
+   "speed": 1.4,
+   "enter": "whip-up"
+  },
+  {
+   "src": "faces",
+   "in": 0.3,
+   "len": 1.5,
+   "enter": "punch",
+   "zoom": [
+    1,
+    1.12
+   ]
+  },
+  {
+   "src": "snow",
+   "in": 0.1,
+   "len": 1,
+   "speed": 1.4,
+   "enter": "whip"
+  },
+  {
+   "src": "storm",
+   "in": 0.2,
+   "len": 1,
+   "speed": 1.4,
+   "enter": "flash",
+   "grade": "night"
+  },
+  {
+   "src": "shot",
+   "in": 0,
+   "len": 2,
+   "enter": "punch"
+  },
+  {
+   "src": "faces",
+   "in": 1.3,
+   "len": 1.5,
+   "speed": 1,
+   "zoom": [
+    1.35,
+    1.7
+   ],
+   "enter": "punch",
+   "shake": 0.3
+  },
+  {
+   "src": "drone",
+   "in": 0.5,
+   "len": 2.5,
+   "speed": 0.7,
+   "enter": "slam",
+   "grade": "bleak",
+   "zoom": [
+    1.05,
+    1.2
+   ]
+  }
+ ],
+ "text": [
+  {
+   "t": 0.1,
+   "len": 2.35,
+   "style": "box",
+   "text": "relax, it's just one zombie",
+   "y": 0.22
+  },
+  {
+   "t": 2.6,
+   "len": 1.2,
+   "style": "pop",
+   "text": "about *that*",
+   "y": 0.24,
+   "size": 1.25
+  },
+  {
+   "t": 4,
+   "len": 2.5,
+   "style": "count",
+   "from": 1,
+   "to": 9000,
+   "run": 1.5,
+   "text": "zombies, one street",
+   "y": 0.22
+  },
+  {
+   "t": 6.6,
+   "len": 1.4,
+   "style": "pop",
+   "text": "*12,000* in the city",
+   "y": 0.25
+  },
+  {
+   "t": 8.05,
+   "len": 1.4,
+   "style": "pop",
+   "text": "each with *their own* body",
+   "y": 0.22
+  },
+  {
+   "t": 9.5,
+   "len": 0.95,
+   "style": "stamp",
+   "text": "in the snow",
+   "y": 0.25
+  },
+  {
+   "t": 10.5,
+   "len": 0.95,
+   "style": "stamp",
+   "text": "in a storm",
+   "y": 0.25,
+   "turn": 5
+  },
+  {
+   "t": 11.5,
+   "len": 1.95,
+   "style": "box",
+   "text": "you: *3 bullets left*",
+   "y": 0.22
+  },
+  {
+   "t": 13.7,
+   "len": 1.25,
+   "style": "pop",
+   "text": "*click* click click",
+   "step": 0.35,
+   "y": 0.24,
+   "size": 0.85
+  },
+  {
+   "t": 15.2,
+   "len": 2.3,
+   "style": "title",
+   "text": "Zombies by *Sunday*",
+   "sub": "Bring friends. And beans.",
+   "y": 0.36,
+   "stay": true
+  }
+ ],
+ "sounds": [
+  {
+   "t": 0,
+   "src": "around-wind-strong-1",
+   "gain": 0.12,
+   "len": 2.4,
+   "fade": 0.2
+  },
+  {
+   "t": 0.5,
+   "src": "dead-moan-1",
+   "gain": 0.7
+  },
+  {
+   "t": 2,
+   "src": "dead-growl-3",
+   "gain": 1
+  },
+  {
+   "t": 2.5,
+   "src": "dead-scream-1",
+   "gain": 0.9,
+   "duck": 0.3
+  },
+  {
+   "t": 2.6,
+   "src": "horde-many-1",
+   "gain": 0.9,
+   "len": 5.3,
+   "fadeIn": 0.3,
+   "fade": 0.4
+  },
+  {
+   "t": 6.6,
+   "src": "town-bell-1",
+   "gain": 0.5,
+   "len": 2.5,
+   "fade": 1
+  },
+  {
+   "t": 8,
+   "src": "horde-few-1",
+   "gain": 0.8,
+   "len": 3.5,
+   "fade": 0.3
+  },
+  {
+   "t": 8.1,
+   "src": "dead-snarl-1",
+   "gain": 0.9
+  },
+  {
+   "t": 9.5,
+   "src": "around-wind-strong-1",
+   "gain": 0.6,
+   "len": 1,
+   "fade": 0.1
+  },
+  {
+   "t": 10.5,
+   "src": "around-thunder-near-1",
+   "gain": 1,
+   "len": 2,
+   "fade": 0.6
+  },
+  {
+   "t": 11.5,
+   "src": "horde-many-2",
+   "gain": 0.7,
+   "len": 3.5,
+   "fade": 0.3
+  },
+  {
+   "t": 12,
+   "src": "shot-pistol-1",
+   "gain": 1,
+   "duck": 0.5,
+   "duckLen": 0.3
+  },
+  {
+   "t": 12,
+   "src": "shot-tail-street-1",
+   "gain": 0.6
+  },
+  {
+   "t": 12.5,
+   "src": "shot-pistol-1",
+   "gain": 1,
+   "duck": 0.5,
+   "duckLen": 0.3
+  },
+  {
+   "t": 12.5,
+   "src": "shot-tail-street-1",
+   "gain": 0.6
+  },
+  {
+   "t": 13,
+   "src": "shot-pistol-1",
+   "gain": 1,
+   "duck": 0.5,
+   "duckLen": 0.3
+  },
+  {
+   "t": 13,
+   "src": "shot-tail-street-1",
+   "gain": 0.6
+  },
+  {
+   "t": 13.75,
+   "src": "gun-dry-1",
+   "gain": 1.6,
+   "duck": 0.75,
+   "duckLen": 0.3
+  },
+  {
+   "t": 14.1,
+   "src": "gun-dry-1",
+   "gain": 1.6,
+   "duck": 0.75,
+   "duckLen": 0.3
+  },
+  {
+   "t": 14.45,
+   "src": "gun-dry-1",
+   "gain": 1.6,
+   "duck": 0.75,
+   "duckLen": 0.3
+  },
+  {
+   "t": 15,
+   "src": "dead-scream-1",
+   "gain": 0.8,
+   "rate": 0.8
+  }
+ ],
+ "music": {
+  "src": "dread",
+  "gain": 0.75,
+  "fade": 0.6
+ }
+}

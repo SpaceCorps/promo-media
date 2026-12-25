@@ -1,0 +1,46 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:Anton;src:url(anton.woff2)} @font-face{font-family:Inter;src:url(inter-800.woff2);font-weight:700}
+body{margin:0;background:#000}</style><canvas id=c width=1080 height=1920></canvas><script>
+// Item-slot explainer: item(scene), its own slots, modules that plug in. draw(scene, t) is a pure function of time.
+const c=document.getElementById('c'),g=c.getContext('2d'),IM={};
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),out=p=>1-(1-clamp(p))**3,back=p=>{p=clamp(p);const s=1.9;return 1+(s+1)*(p-1)**3+s*(p-1)**2};
+const COL={dmg:'#ff8a4c',crit:'#ffd24a',pen:'#c08bff',cap:'#5db8ff',abs:'#7de3ff',spd:'#7dffb0'};
+function bg(t,hue){const r=g.createRadialGradient(540,760,40,540,860,1250);r.addColorStop(0,hue);r.addColorStop(.55,'#120d18');r.addColorStop(1,'#07060b');g.fillStyle=r;g.fillRect(0,0,1080,1920);
+ for(let i=0;i<90;i++){const x=(i*397.3)%1080,s=.4+(i*7%10)/10,y=((i*631.7)+t*60*s)%1920;g.fillStyle=`rgba(255,255,255,${.12+.3*s})`;g.fillRect(x,y,2+s*1.5,2+s*1.5)}}
+function icon(n,x,y,s,a=1){if(!IM[n])return;g.globalAlpha=a;g.drawImage(IM[n],x-s/2,y-s/2,s,s);g.globalAlpha=1}
+function box(x,y,s,r=.2){g.beginPath();g.roundRect(x-s/2,y-s/2,s,s,s*r)}
+function text(s,x,y,size,col,font='Anton',al='center',w=''){g.font=`${w} ${size}px ${font}`;g.textAlign=al;g.fillStyle=col;g.fillText(s,x,y)}
+function socket(x,y,s,t,at,mod,col){ // appears at `at.in`, filled at `at.fill`
+ const p=back((t-at.in)/.3);if(t<at.in)return;const f=t-at.fill,full=f>=0;
+ g.save();g.translate(x,y);g.scale(p,p);box(0,0,s);g.fillStyle=full?col+'2e':'rgba(255,255,255,.05)';g.fill();g.lineWidth=5;g.strokeStyle=full?col:'rgba(255,255,255,.45)';if(!full)g.setLineDash([16,11]);g.stroke();g.setLineDash([]);
+ if(!full){g.fillStyle='rgba(255,255,255,.4)';g.fillRect(-s*.13,-3,s*.26,6);g.fillRect(-3,-s*.13,6,s*.26)}g.restore();
+ if(mod&&t>at.fill-.22){const q=clamp((t-at.fill+.22)/.22),e=q*q;const k=full?1+.22*Math.exp(-f*9)*Math.cos(f*26):1.9-.9*e;icon(mod,x+(1-e)*(x-540)*.5,y+(1-e)*420,s*.94*k,clamp(q*3))}
+ if(full&&f<.4){g.globalAlpha=(1-f/.4);g.lineWidth=10*(1-f/.4)+1;g.strokeStyle=col;box(x,y,s*(1+out(f/.4)*.55));g.stroke();g.globalAlpha=1}}
+function stat(label,v,y,col,unit,t,hit,max){const f=t-hit,k=1+(f>=0?.22*Math.exp(-f*8):0);
+ text(label,130,y,46,'rgba(255,255,255,.72)','Inter','left','700');g.save();g.translate(950,y);g.scale(k,k);text(v+unit,0,8,92,col,'Anton','right');g.restore();
+ g.fillStyle='rgba(255,255,255,.1)';g.beginPath();g.roundRect(130,y+32,820,14,7);g.fill();g.fillStyle=col;g.beginPath();g.roundRect(130,y+32,Math.max(14,820*clamp(max)),14,7);g.fill()}
+const val=(t,steps)=>{let v=steps[0][1];for(let i=1;i<steps.length;i++){const [at,to]=steps[i];if(t>=at)v=steps[i-1][1]+(to-steps[i-1][1])*out((t-at)/.25)}return v};
+const last=(t,steps)=>steps.slice(1).filter(s=>s[0]<=t).map(s=>s[0]).pop()??-9;
+const fmt=v=>Math.round(v).toLocaleString('en-US');
+function item(o,t){bg(t,o.hue);const n=o.mods.length,s=n>3?200:230,gap=n>3?232:285;const bob=Math.sin(t*2)*8,L=last(t,[[0,0],...o.mods.map(m=>[m[1],0])]),kick=Math.exp(-(t-L)*10);
+ const e=o.pop?back(t/.35):1;g.save();g.translate(540,o.iy??700);const gl=g.createRadialGradient(0,0,30,0,0,360);gl.addColorStop(0,o.col+'66');gl.addColorStop(1,o.col+'00');g.fillStyle=gl;g.fillRect(-360,-360,720,720);g.restore();
+ icon(o.icon,540,(o.iy??700)+bob,470*e*(1+.07*kick));
+ text(o.name,540,1000,o.name.length>14?82:98,'#fff');
+ o.mods.forEach((m,i)=>socket(540+(i-(n-1)/2)*gap,1150,s,t,{in:(o.sockIn??-1)+i*.12,fill:m[1]},m[0],m[2]));
+ o.stats?.forEach((q,i)=>stat(q.label,q.pct?Math.round(val(t,q.steps)):fmt(val(t,q.steps)),1395+i*130,q.col,q.unit||'',t,last(t,q.steps),val(t,q.steps)/q.max))}
+const LS={label:'DAMAGE',col:COL.dmg,max:330},A=(ts)=>[['damage-amp-v',ts[0],COL.dmg],['damage-amp-v',ts[1],COL.dmg],['crit-amp-v',ts[2],COL.crit],['penetration-amp-v',ts[3],COL.pen]];
+const S={
+ own:{len:2.4,f:t=>item({hue:'#4a2a16',col:'#ffb13d',icon:'helios-beam',name:'HELIOS BEAM',pop:1,sockIn:.6,mods:A([9,9,9,9])},t)},
+ plug:{len:3.6,f:t=>item({hue:'#4a2a16',col:'#ffb13d',icon:'helios-beam',name:'HELIOS BEAM',mods:A([.6,1.2,1.8,2.4]),stats:[
+   {...LS,steps:[[0,160],[.6,220],[1.2,280],[1.8,305]]},{label:'CRIT CHANCE',col:COL.crit,unit:'%',max:62,pct:1,steps:[[0,20],[.6,28],[1.2,36],[1.8,59]]},{label:'SHIELD PENETRATION',col:COL.pen,unit:'%',max:30,pct:1,steps:[[0,0],[2.4,24]]}]},t)},
+ shield:{len:2.4,f:t=>item({hue:'#152a4a',col:'#6aa8ff',icon:'heavy-shield-core',name:'HEAVY SHIELD CORE',pop:1,sockIn:.05,mods:[['capacity-shield-cell-v',.6,COL.cap],['capacity-shield-cell-v',1.0,COL.cap],['absorption-shield-cell-v',1.4,COL.abs]],stats:[
+   {label:'SHIELD',col:COL.cap,max:80000,steps:[[0,25000],[.6,45000],[1.0,65000],[1.4,75000]]},{label:'ABSORPTION',col:COL.abs,unit:'%',max:90,pct:1,steps:[[0,55],[.6,62],[1.0,69],[1.4,83]]}]},t)},
+ engine:{len:2.4,f:t=>item({hue:'#143a2c',col:'#7dffb0',icon:'engine-iv',name:'ENGINE IV',pop:1,sockIn:.05,mods:[['impulse-thruster-v',.6,COL.spd],['impulse-thruster-v',1.0,COL.spd],['momentum-thruster-v',1.4,'#ff7be0']],stats:[ENG]},t)},
+ drone:{len:3.0,f:t=>{bg(t,'#46331a');const e=back(t/.35),d=t>=.6?Math.exp(-(t-.6)*8):0;icon('master-drone',540,480+Math.sin(t*2)*8,520*e*(1+.06*d));text('MASTER DRONE',540,740,98,'#fff');
+  [310,770].forEach((x,i)=>{const at=.6+i*.3;g.strokeStyle='rgba(255,255,255,.25)';g.lineWidth=5;g.beginPath();g.moveTo(540,775);g.lineTo(x,850);g.stroke();socket(x,1000,290,t,{in:.05+i*.1,fill:at},'helios-beam','#ffb13d');
+   for(let j=0;j<4;j++){const m=['damage-amp-v','damage-amp-v','crit-amp-v','penetration-amp-v'][j],mc=[COL.dmg,COL.dmg,COL.crit,COL.pen][j];if(t>=at+.15)socket(x+(j%2?1:-1)*72,1245+(j>>1)*146,128,t,{in:at+.15+j*.05,fill:1.5+i*.6+j*.12},m,mc)}})}}};
+// (an engine is (base + added speed) x the thrusters' multipliers)
+var ENG={label:'SPEED',col:COL.spd,max:68,steps:[[0,15],[.6,29.9],[1.0,45.6],[1.4,62.8]]};
+window.draw=(k,t)=>{S[k].f(t)};window.lens=()=>Object.fromEntries(Object.entries(S).map(([k,v])=>[k,v.len]));
+window.load=async()=>{for(const n of ['helios-beam','damage-amp-v','crit-amp-v','penetration-amp-v','heavy-shield-core','capacity-shield-cell-v','absorption-shield-cell-v','engine-iv','impulse-thruster-v','momentum-thruster-v','master-drone']){const i=new Image;i.src='icons/'+n+'.png';await i.decode();IM[n]=i}await document.fonts.load('40px Anton');await document.fonts.load('700 40px Inter')}
+</script>

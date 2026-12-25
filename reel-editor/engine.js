@@ -62,7 +62,10 @@
   function drawClip(ctx, project, now, picture) {
     const [W, H] = project.size;
     const { clip, local, index } = now;
-    const part = clamp(local / clip.len);
+    let part = clamp(local / clip.len);
+    // `ease: true` starts and stops a zoom or pan softly; `move: [from, to]` keeps it to those seconds of the clip.
+    if (clip.move) part = clamp((local - clip.move[0]) / (clip.move[1] - clip.move[0]));
+    if (clip.ease) part = part * part * (3 - 2 * part);
     let zoom = Array.isArray(clip.zoom) ? mix(clip.zoom[0], clip.zoom[1], part) : clip.zoom || 1;
     const pan = clip.pan || [[0, 0], [0, 0]];
     let x = mix(pan[0][0], pan[1][0], part);
@@ -81,6 +84,15 @@
       smear = left;
     }
     const shake = (clip.shake || 0) + (enter === "slam" ? 1.6 * (1 - clamp(since / 0.35)) : 0);
+    // `kicks: [0.6, 1.8]` jolts the picture at these seconds of the clip, for a hit.
+    let kick = 0;
+    for (const at of clip.kicks || []) if (local >= at) kick = Math.max(kick, 1 - (local - at) / 0.3);
+    if (kick > 0) {
+      const step = Math.floor(local * 30) + index * 31;
+      zoom *= 1 + 0.1 * kick * kick;
+      x += noise(step) * 0.016 * kick;
+      y += noise(step + 50) * 0.011 * kick;
+    }
     if (shake) {
       const step = Math.floor(local * 30) + index * 97;
       x += noise(step) * 0.012 * shake;
@@ -212,6 +224,23 @@
       ctx.font = `400 ${px}px ${look.display}`;
       const lines = breakLines(ctx, item.text.toUpperCase(), W * 0.86);
       const step = item.step ?? 0.07;
+      // `plate: true` puts a dark panel behind the words, for captions over a busy picture such as a menu.
+      if (item.plate) {
+        const wide = Math.max(...lines.map((line) => line.width)) + px * 0.9;
+        const high = lines.length * px * 1.16 + px * 0.5;
+        const s = mix(0.85, 1, back(local / 0.16));
+        ctx.save();
+        ctx.translate(cx, cy);
+        ctx.scale(s, s);
+        ctx.fillStyle = "rgba(10,10,14,0.88)";
+        ctx.strokeStyle = color;
+        ctx.lineWidth = px * 0.05;
+        ctx.beginPath();
+        ctx.roundRect(-wide / 2, -high / 2, wide, high, px * 0.28);
+        ctx.fill();
+        ctx.stroke();
+        ctx.restore();
+      }
       let n = 0;
       lines.forEach((line, row) => {
         const y = cy + (row - (lines.length - 1) / 2) * px * 1.16 + px * 0.42;
@@ -271,7 +300,7 @@
       // A number that runs up, with a line of words below it.
       const px = size * 0.25;
       const t = out(local / Math.max(0.1, item.run ?? item.len * 0.7));
-      const number = Math.round(mix(item.from || 0, item.to || 0, t)).toLocaleString("en-US");
+      const number = Math.round(mix(item.from || 0, item.to || 0, t)).toLocaleString("en-US") + (item.unit || "");
       ctx.font = `400 ${px}px ${look.display}`;
       // As wide as the last number, so that it does not jump about.
       const w = ctx.measureText(number).width;
@@ -300,6 +329,61 @@
       ctx.fill();
       ctx.fillStyle = look.ink;
       ctx.fillText(item.text, x, cy + px * 0.35);
+    } else if (style === "card") {
+      // Who it is and what it does: a name, and a chip for each ability that lights up at its second in `hits`.
+      const px = size * 0.15;
+      const come = out(local / 0.2);
+      ctx.translate(cx - (1 - come) * W * 0.25, cy);
+      ctx.globalAlpha *= clamp(local / 0.1);
+      if (item.sub) {
+        const small = px * 0.27;
+        ctx.font = `800 ${small}px ${look.text}`;
+        ctx.letterSpacing = `${small * 0.12}px`;
+        const text = item.sub.toUpperCase();
+        outlined(text, -ctx.measureText(text).width / 2, -px * 0.52, small, color);
+        ctx.letterSpacing = "0px";
+      }
+      ctx.font = `400 ${px}px ${look.display}`;
+      const name = item.text.toUpperCase();
+      outlined(name, -ctx.measureText(name).width / 2, px * 0.5, px, look.ink);
+      const chips = item.chips || [];
+      const small = size * (item.chip || 0.04);
+      ctx.font = `800 ${small}px ${look.text}`;
+      const pad = small * 0.62;
+      const high = small * 2;
+      const gap = small * 0.4;
+      const most = W * 0.8;
+      const rows = [[]];
+      let used = 0;
+      chips.forEach((label, i) => {
+        const w = ctx.measureText(label).width + pad * 2;
+        if (used && (used + gap + w > most || (chips.length === 4 && i === 2))) { rows.push([]); used = 0; }
+        rows[rows.length - 1].push({ label, i, w, x: used ? used + gap : 0 });
+        used += (used ? gap : 0) + w;
+      });
+      rows.forEach((row, r) => {
+        const wide = row.length ? row[row.length - 1].x + row[row.length - 1].w : 0;
+        for (const chip of row) {
+          const late = clamp((local - 0.08 - chip.i * 0.05) / 0.15);
+          if (!late) continue;
+          const hit = (item.hits || []).filter(([i, at]) => i === chip.i && local >= at).map(([, at]) => local - at).pop();
+          const lit = hit !== undefined;
+          const grow = mix(0.6, 1, back(late)) * (lit ? 1 + 0.32 * (1 - out(hit / 0.3)) : 1);
+          ctx.save();
+          ctx.translate(-wide / 2 + chip.x + chip.w / 2, px * 0.82 + high / 2 + r * (high + gap));
+          ctx.scale(grow, grow);
+          ctx.beginPath();
+          ctx.roundRect(-chip.w / 2, -high / 2, chip.w, high, small * 0.5);
+          ctx.fillStyle = lit ? color : "rgba(12,12,16,0.8)";
+          ctx.fill();
+          ctx.lineWidth = small * 0.07;
+          ctx.strokeStyle = lit ? "#fff" : "rgba(255,255,255,0.4)";
+          ctx.stroke();
+          ctx.fillStyle = lit ? "#111" : "#fff";
+          ctx.fillText(chip.label, -ctx.measureText(chip.label).width / 2, small * 0.36);
+          ctx.restore();
+        }
+      });
     } else if (style === "title") {
       // The last card: the name of the game, and a line below it.
       const px = size * 0.17;
@@ -412,5 +496,5 @@
   }
 
   root.Reel = { draw, layout, duration, clipAt, sourceTime, schedule, check, GRADES: Object.keys(GRADES),
-    STYLES: ["pop", "box", "stamp", "count", "tag", "title"], ENTERS: ["cut", "punch", "whip", "whip-up", "slam", "flash"] };
+    STYLES: ["pop", "box", "stamp", "count", "tag", "card", "title"], ENTERS: ["cut", "punch", "whip", "whip-up", "slam", "flash"] };
 })(typeof window === "undefined" ? globalThis : window);

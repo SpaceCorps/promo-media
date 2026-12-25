@@ -29,8 +29,8 @@ Paths in `media` count from the project file. Clips stand one after the other; c
 
 | Part | Fields besides `src`, `in`, `len` |
 |---|---|
-| clip | `speed`, or `ramp: [2, 0.4]` from fast to slow; `zoom` a number or `[from, to]`; `pan: [[x, y], [x, y]]`; `flip`; `shake` 0 to 2; `fade` to black at its end; `grade` none, cold, warm, punch, bright, bleak, night; `enter` cut, punch, whip, whip-up, slam, flash |
-| text | `style`: **pop** big words one by one, **box** white feed captions, **stamp** slammed on (`turn`), **count** a number `from`-`to` within `run` seconds, **tag** a small label, **title** the last card with `sub`. Also `x`, `y`, `size`, `color`, `stay` (no fade at the end). `*word*` takes the accent colour |
+| clip | `speed`, or `ramp: [2, 0.4]` from fast to slow; `zoom` a number or `[from, to]`; `pan: [[x, y], [x, y]]`; `flip`; `shake` 0 to 2; `ease: true` to start and stop a zoom or pan softly; `move: [from, to]` to keep it to those seconds; `kicks: [0.6, 1.8]` to jolt the picture at those seconds; `fade` to black at its end; `grade` none, cold, warm, punch, bright, bleak, night; `enter` cut, punch, whip, whip-up, slam, flash |
+| text | `style`: **pop** big words one by one, **box** white feed captions, **stamp** slammed on (`turn`), **count** a number `from`-`to` within `run` seconds, **tag** a small label, **card** a name with `sub` and `chips`, each lit at its second in `hits: [[chip, second]]`, **title** the last card with `sub`. A pop takes `plate: true`, a dark panel for busy pictures; a count takes a `unit`. Also `x`, `y`, `size`, `color`, `stay` (no fade at the end). `*word*` takes the accent colour |
 | sound | `gain`, `rate`, `loop`, `fadeIn`, `fade`, `duck` 0 to 1: how far the music gives way, for `duckLen` seconds |
 
 Keep words between 0.12 and 0.72 of the height and off the right edge: the apps put their own buttons there.
