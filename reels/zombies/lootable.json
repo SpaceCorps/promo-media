@@ -1,0 +1,495 @@
+{
+ "title": "Every building is lootable",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "bpm": 130,
+ "grade": "punch",
+ "vignette": 0.35,
+ "theme": {
+  "accent": "#ffc21a",
+  "accentInk": "#17130a"
+ },
+ "media": {
+  "town": "footage/town.mp4",
+  "grocery": "footage/grocery.mp4",
+  "kitchen": "footage/kitchen.mp4",
+  "living": "footage/living.mp4",
+  "bedroom": "footage/bedroom.mp4",
+  "hardware": "footage/hardware.mp4",
+  "pharmacy": "footage/pharmacy.mp4",
+  "hunting": "footage/hunting.mp4",
+  "enter": "footage/enter.mp4",
+  "fridge": "footage/fridge.mp4",
+  "toshelf": "footage/toshelf.mp4",
+  "shelf": "footage/shelf.mp4",
+  "rise": "footage/rise.mp4",
+  "window": "footage/window.mp4",
+  "around-thunder-near-1": "media/around-thunder-near-1.ogg",
+  "around-wind-strong-1": "media/around-wind-strong-1.ogg",
+  "chase": "media/chase.wav",
+  "dead-growl-1": "media/dead-growl-1.ogg",
+  "dead-growl-3": "media/dead-growl-3.ogg",
+  "dead-moan-1": "media/dead-moan-1.ogg",
+  "dead-moan-5": "media/dead-moan-5.ogg",
+  "dead-scream-1": "media/dead-scream-1.ogg",
+  "dead-snarl-1": "media/dead-snarl-1.ogg",
+  "door-breaks-1": "media/door-breaks-1.ogg",
+  "door-creak-1": "media/door-creak-1.ogg",
+  "door-flat-open-1": "media/door-flat-open-1.ogg",
+  "door-hit-wood-1": "media/door-hit-wood-1.ogg",
+  "door-hit-wood-2": "media/door-hit-wood-2.ogg",
+  "door-outer-open-1": "media/door-outer-open-1.ogg",
+  "dread": "media/dread.wav",
+  "gun-dry-1": "media/gun-dry-1.ogg",
+  "gun-dry-2": "media/gun-dry-2.ogg",
+  "horde-few-1": "media/horde-few-1.ogg",
+  "horde-many-1": "media/horde-many-1.ogg",
+  "horde-many-2": "media/horde-many-2.ogg",
+  "horde-steps-1": "media/horde-steps-1.ogg",
+  "search-cloth-1": "media/search-cloth-1.ogg",
+  "search-cupboard-1": "media/search-cupboard-1.ogg",
+  "search-drawer-1": "media/search-drawer-1.ogg",
+  "search-fridge-1": "media/search-fridge-1.ogg",
+  "search-metal-1": "media/search-metal-1.ogg",
+  "search-put-hard-1": "media/search-put-hard-1.ogg",
+  "search-tins-1": "media/search-tins-1.ogg",
+  "search-zip-1": "media/search-zip-1.ogg",
+  "shot-pistol-1": "media/shot-pistol-1.ogg",
+  "shot-pistol-2": "media/shot-pistol-2.ogg",
+  "shot-tail-street-1": "media/shot-tail-street-1.ogg",
+  "town-bell-1": "media/town-bell-1.ogg"
+ },
+ "clips": [
+  {
+   "src": "town",
+   "in": 0.05,
+   "len": 2.3077,
+   "speed": 1.09
+  },
+  {
+   "src": "enter",
+   "in": 13.7,
+   "len": 1.3846,
+   "speed": 4,
+   "enter": "whip",
+   "grade": "bright"
+  },
+  {
+   "src": "kitchen",
+   "in": 0.05,
+   "len": 0.9231,
+   "enter": "punch",
+   "speed": 1.35,
+   "grade": "bright"
+  },
+  {
+   "src": "living",
+   "in": 0.05,
+   "len": 0.9231,
+   "enter": "whip",
+   "speed": 1.35,
+   "grade": "bright"
+  },
+  {
+   "src": "bedroom",
+   "in": 0.05,
+   "len": 0.9231,
+   "enter": "punch",
+   "speed": 1.35,
+   "grade": "bright"
+  },
+  {
+   "src": "grocery",
+   "in": 0.05,
+   "len": 0.9231,
+   "enter": "whip",
+   "speed": 1.35,
+   "grade": "bright"
+  },
+  {
+   "src": "hardware",
+   "in": 0.05,
+   "len": 0.9231,
+   "enter": "punch",
+   "speed": 1.35,
+   "grade": "bright"
+  },
+  {
+   "src": "pharmacy",
+   "in": 0.05,
+   "len": 0.9231,
+   "enter": "whip",
+   "speed": 1.35,
+   "grade": "bright"
+  },
+  {
+   "src": "fridge",
+   "in": 0.05,
+   "len": 1.3846,
+   "ramp": [
+    1,
+    6
+   ],
+   "enter": "punch",
+   "grade": "bright"
+  },
+  {
+   "src": "fridge",
+   "in": 5.55,
+   "len": 0.9231,
+   "speed": 0.75,
+   "zoom": 2.4,
+   "pan": [
+    [
+     0.6,
+     0.05
+    ],
+    [
+     0.6,
+     0.05
+    ]
+   ],
+   "enter": "punch",
+   "grade": "bright"
+  },
+  {
+   "src": "fridge",
+   "in": 6.35,
+   "len": 0.9231,
+   "speed": 0.9,
+   "zoom": 2.2,
+   "pan": [
+    [
+     -0.59,
+     0.05
+    ],
+    [
+     -0.59,
+     0.05
+    ]
+   ],
+   "enter": "whip",
+   "grade": "bright"
+  },
+  {
+   "src": "toshelf",
+   "in": 1.6,
+   "len": 0.9231,
+   "speed": 3.5,
+   "enter": "whip",
+   "grade": "bright"
+  },
+  {
+   "src": "shelf",
+   "in": 6.15,
+   "len": 0.9231,
+   "speed": 0.8,
+   "zoom": 2.4,
+   "pan": [
+    [
+     0.6,
+     0.05
+    ],
+    [
+     0.6,
+     0.05
+    ]
+   ],
+   "enter": "punch"
+  },
+  {
+   "src": "shelf",
+   "in": 7.05,
+   "len": 0.9231,
+   "speed": 0.85,
+   "zoom": 2.2,
+   "pan": [
+    [
+     -0.59,
+     0.05
+    ],
+    [
+     -0.59,
+     0.05
+    ]
+   ],
+   "enter": "whip"
+  },
+  {
+   "src": "hunting",
+   "in": 0.05,
+   "len": 0.4615,
+   "enter": "slam",
+   "speed": 1.2,
+   "grade": "bright"
+  },
+  {
+   "src": "kitchen",
+   "in": 0.8,
+   "len": 0.4615,
+   "enter": "punch",
+   "speed": 1.2,
+   "zoom": 1.15,
+   "grade": "bright"
+  },
+  {
+   "src": "pharmacy",
+   "in": 0.5,
+   "len": 0.4615,
+   "enter": "punch",
+   "speed": 1.2,
+   "zoom": 1.15,
+   "grade": "bright"
+  },
+  {
+   "src": "bedroom",
+   "in": 0.7,
+   "len": 0.4615,
+   "enter": "punch",
+   "speed": 1.2,
+   "zoom": 1.15,
+   "grade": "bright"
+  },
+  {
+   "src": "living",
+   "in": 0.7,
+   "len": 0.4615,
+   "enter": "punch",
+   "speed": 1.2,
+   "zoom": 1.15,
+   "grade": "bright"
+  },
+  {
+   "src": "window",
+   "in": 0.05,
+   "len": 2.7692,
+   "enter": "flash",
+   "speed": 0.84
+  },
+  {
+   "src": "rise",
+   "in": 2.3,
+   "len": 2.3077,
+   "speed": 0.8,
+   "enter": "slam",
+   "grade": "bleak",
+   "fade": 0.3
+  }
+ ],
+ "text": [
+  {
+   "t": 0.046,
+   "len": 2.288,
+   "style": "pop",
+   "text": "pick *any* building",
+   "y": 0.24
+  },
+  {
+   "t": 2.308,
+   "len": 1.365,
+   "style": "pop",
+   "text": "yes, *that one* too",
+   "y": 0.24
+  },
+  {
+   "t": 3.692,
+   "len": 1.826,
+   "style": "count",
+   "from": 0,
+   "to": 1943,
+   "run": 0.7,
+   "text": "buildings you can enter",
+   "y": 0.24
+  },
+  {
+   "t": 5.538,
+   "len": 1.826,
+   "style": "count",
+   "from": 0,
+   "to": 91012,
+   "run": 0.7,
+   "text": "rooms",
+   "y": 0.24
+  },
+  {
+   "t": 7.385,
+   "len": 1.826,
+   "style": "pop",
+   "text": "homes, shops, *pharmacies*",
+   "y": 0.24
+  },
+  {
+   "t": 9.231,
+   "len": 1.365,
+   "style": "box",
+   "text": "is there food in the fridge?",
+   "y": 0.24
+  },
+  {
+   "t": 11.539,
+   "len": 0.903,
+   "style": "stamp",
+   "text": "Looted",
+   "y": 0.2
+  },
+  {
+   "t": 12.461,
+   "len": 0.903,
+   "style": "box",
+   "text": "and on the shelf?",
+   "y": 0.24
+  },
+  {
+   "t": 14.308,
+   "len": 0.903,
+   "style": "stamp",
+   "text": "Also looted",
+   "y": 0.2,
+   "turn": 5
+  },
+  {
+   "t": 15.231,
+   "len": 2.288,
+   "style": "count",
+   "from": 0,
+   "to": 199166,
+   "run": 1.2,
+   "text": "places to loot",
+   "y": 0.26
+  },
+  {
+   "t": 17.585,
+   "len": 2.749,
+   "style": "box",
+   "text": "great. now get back out.",
+   "y": 0.2
+  },
+  {
+   "t": 20.4,
+   "len": 2.288,
+   "style": "title",
+   "text": "Zombies by *Sunday*",
+   "sub": "One city. Go in anywhere.",
+   "y": 0.36,
+   "stay": true
+  }
+ ],
+ "sounds": [
+  {
+   "t": 0.0,
+   "src": "around-wind-strong-1",
+   "gain": 0.4,
+   "len": 2.3,
+   "fade": 0.3
+  },
+  {
+   "t": 2.4,
+   "src": "door-outer-open-1",
+   "gain": 1
+  },
+  {
+   "t": 2.862,
+   "src": "door-creak-1",
+   "gain": 0.8
+  },
+  {
+   "t": 3.692,
+   "src": "search-cupboard-1",
+   "gain": 1
+  },
+  {
+   "t": 4.615,
+   "src": "door-flat-open-1",
+   "gain": 0.9
+  },
+  {
+   "t": 5.538,
+   "src": "search-cloth-1",
+   "gain": 1
+  },
+  {
+   "t": 6.462,
+   "src": "search-tins-1",
+   "gain": 1
+  },
+  {
+   "t": 7.385,
+   "src": "search-metal-1",
+   "gain": 1
+  },
+  {
+   "t": 8.308,
+   "src": "search-zip-1",
+   "gain": 1
+  },
+  {
+   "t": 9.231,
+   "src": "search-fridge-1",
+   "gain": 1.2
+  },
+  {
+   "t": 11.539,
+   "src": "search-put-hard-1",
+   "gain": 1.3,
+   "duck": 0.4
+  },
+  {
+   "t": 11.815,
+   "src": "search-tins-1",
+   "gain": 1
+  },
+  {
+   "t": 12.461,
+   "src": "search-tins-1",
+   "gain": 1
+  },
+  {
+   "t": 14.308,
+   "src": "search-put-hard-1",
+   "gain": 1.3,
+   "duck": 0.4
+  },
+  {
+   "t": 14.585,
+   "src": "search-tins-1",
+   "gain": 1
+  },
+  {
+   "t": 15.231,
+   "src": "search-drawer-1",
+   "gain": 1
+  },
+  {
+   "t": 15.692,
+   "src": "search-cupboard-1",
+   "gain": 1
+  },
+  {
+   "t": 17.538,
+   "src": "horde-many-1",
+   "gain": 1.1,
+   "len": 2.769230769230769,
+   "duck": 0.6,
+   "duckLen": 2.4,
+   "fade": 0.2
+  },
+  {
+   "t": 18.231,
+   "src": "dead-moan-5",
+   "gain": 0.9
+  },
+  {
+   "t": 20.308,
+   "src": "dead-scream-1",
+   "gain": 0.9
+  }
+ ],
+ "music": {
+  "src": "chase",
+  "gain": 0.7,
+  "fade": 0.6
+ }
+}
