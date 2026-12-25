@@ -10,3 +10,4 @@ publishing service reads. SpaceCorps 2027 is a free space MMO for Windows, macOS
 - Releases `v<version>` hold the videos, release `cards` the picture posts.
 - `schedule.json`: every post of the history series with its day and hour (Europe/Stockholm).
 - `feeds/*.xml`: one RSS feed per channel. `.github/workflows/feeds.yml` adds each post at its hour (`scripts/feeds.py`).
+- `reel-editor/`: the editor that cuts short vertical videos from game footage, by hand or by script.
