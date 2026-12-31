@@ -1,0 +1,226 @@
+{
+  "project_id": "spacecorps-2026-our-first-chapter-master",
+  "version": 1,
+  "timeline": {
+    "fps": 24,
+    "render_size": [
+      1600,
+      900
+    ],
+    "stage_height": 800,
+    "output_size": [
+      1920,
+      1080
+    ],
+    "scene_seconds": 2.43,
+    "hold_seconds": 1.72,
+    "finale_seconds": 4.31
+  },
+  "palette": {
+    "background": "#09090b",
+    "foreground": "#fafafa",
+    "muted": "#a1a1aa",
+    "accent": "#00cc92"
+  },
+  "fonts": {
+    "Regular": "fonts/Geist-Regular.ttf",
+    "Medium": "fonts/Geist-Medium.ttf"
+  },
+  "mosaic": {
+    "columns": 3,
+    "tile_size": [
+      340,
+      170
+    ],
+    "gap": 12,
+    "origin": [
+      532,
+      183
+    ],
+    "extra_tiles": [
+      {
+        "id": "obop-crm-final",
+        "asset": "obop-crm",
+        "fit": "contain"
+      }
+    ]
+  },
+  "title": {
+    "lines": [
+      {
+        "text": "Our first",
+        "pos": [
+          48,
+          214
+        ],
+        "size": 77,
+        "weight": "Medium",
+        "color": "foreground"
+      },
+      {
+        "text": "chapter",
+        "pos": [
+          48,
+          291
+        ],
+        "size": 77,
+        "weight": "Medium",
+        "color": "foreground"
+      },
+      {
+        "text": "2026",
+        "pos": [
+          44,
+          403
+        ],
+        "size": 132,
+        "weight": "Medium",
+        "color": "accent"
+      },
+      {
+        "text": "SpaceCorps Technology AB",
+        "pos": [
+          50,
+          573
+        ],
+        "size": 26,
+        "weight": "Regular",
+        "color": "foreground"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "obop",
+      "title": "obop",
+      "description": "AI-first business platform",
+      "sources": [
+        {
+          "at": 0,
+          "asset": "obop-crm",
+          "fit": "contain"
+        },
+        {
+          "at": 0.78,
+          "asset": "obop-sales",
+          "fit": "contain"
+        },
+        {
+          "at": 1.46,
+          "asset": "obop-dashboard",
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "id": "spacecorps-2027",
+      "title": "SpaceCorps 2027",
+      "description": "Space MMO · Early Access",
+      "sources": [
+        {
+          "at": 0,
+          "asset": "spacecorps-trailer",
+          "start": 0.65,
+          "duration": 2.4,
+          "crop": [
+            1200,
+            600,
+            40,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zombies-by-sunday",
+      "title": "Zombies by Sunday",
+      "description": "In development",
+      "sources": [
+        {
+          "at": 0,
+          "asset": "zombies-demo",
+          "start": 10.7,
+          "duration": 2.4,
+          "crop": [
+            1080,
+            540,
+            0,
+            730
+          ]
+        }
+      ]
+    },
+    {
+      "id": "space3d",
+      "title": "Space3d",
+      "description": "Cross-platform Rust engine",
+      "sources": [
+        {
+          "at": 0,
+          "asset": "space3d-demo",
+          "start": 3.3,
+          "duration": 2.4,
+          "crop": [
+            1256,
+            628,
+            2,
+            0
+          ]
+        },
+        {
+          "at": 1.13,
+          "asset": "space3d-dubai",
+          "fit": "cover"
+        }
+      ]
+    },
+    {
+      "id": "open-runner",
+      "title": "Open Runner",
+      "description": "Self-hosted builds and tests",
+      "sources": [
+        {
+          "at": 0,
+          "asset": "runner-dashboard",
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "id": "most-active-devs",
+      "title": "Most Active Devs",
+      "description": "GitHub developer rankings",
+      "sources": [
+        {
+          "at": 0,
+          "asset": "mostactive-screenshot",
+          "fit": "top"
+        }
+      ]
+    },
+    {
+      "id": "rusttaskmanager",
+      "title": "RustTaskManager",
+      "description": "Native system monitoring",
+      "sources": [
+        {
+          "at": 0,
+          "asset": "task-performance",
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "id": "space3d-molecular",
+      "title": "Space3d-Molecular",
+      "description": "Scientific simulation",
+      "sources": [
+        {
+          "at": 0,
+          "asset": "molecular-crystal",
+          "fit": "cover"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "approved_master": "SpaceCorps-2026-Our-First-Chapter-Revised.mp4",
+  "sha256": "59cfe00d8f68c51fe91bbf9d1e00f4f4794e34baa9f36596e342a9dec5326a5c",
+  "size": 10641601,
+  "output_size": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "frame_count": 570,
+  "duration_seconds": 23.75,
+  "audio_streams": 0,
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_frames": "570"
+      }
+    ],
+    "format": {
+      "duration": "23.750000",
+      "size": "10641601"
+    }
+  },
+  "reference_environment": {
+    "python": "3.12.16",
+    "Pillow": "13.0.0",
+    "numpy": "2.3.5",
+    "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "sample_raw_frame_sha256": [
+    {
+      "frame": 0,
+      "seconds": 0.0,
+      "sha256": "5c77c3060f6fa692bebf7170e98c5898813489c10730520f50c88c535f21e796"
+    },
+    {
+      "frame": 7,
+      "seconds": 0.2916666666666667,
+      "sha256": "5c77c3060f6fa692bebf7170e98c5898813489c10730520f50c88c535f21e796"
+    },
+    {
+      "frame": 23,
+      "seconds": 0.9583333333333334,
+      "sha256": "c4386d579b0a01746cf48c7a78b568a0f8392d8b9e7f650293f3180f99cb3f98"
+    },
+    {
+      "frame": 35,
+      "seconds": 1.4583333333333333,
+      "sha256": "c4386d579b0a01746cf48c7a78b568a0f8392d8b9e7f650293f3180f99cb3f98"
+    },
+    {
+      "frame": 46,
+      "seconds": 1.9166666666666667,
+      "sha256": "ed943cc365e038437646a57d016329bb9e180f9ec4b3eb5ba9e0a5ee0a76f3b0"
+    },
+    {
+      "frame": 54,
+      "seconds": 2.25,
+      "sha256": "dd2ec683e4c7bbc3c18bd816d8aef7f8bcca41b5102ec91104481f74f8b9cbc0"
+    },
+    {
+      "frame": 57,
+      "seconds": 2.375,
+      "sha256": "b1cd987f469572724218bf9bc514d01291f5fb04a6698725a8658000feb77285"
+    },
+    {
+      "frame": 58,
+      "seconds": 2.4166666666666665,
+      "sha256": "d1144b920d0b9f4b7ae476d6ca2361f950d8fbc6cc10b00d9f45fe5535a1a7d2"
+    },
+    {
+      "frame": 62,
+      "seconds": 2.5833333333333335,
+      "sha256": "ce9cb10227679786fb8aaf68a9e742e9dc667de7116328293bf6b5489e18d5ad"
+    },
+    {
+      "frame": 81,
+      "seconds": 3.375,
+      "sha256": "ec9d7c812be0d2bceb44e6944eb84e50a351e4c4756f0c71fe46be7d74e9f091"
+    },
+    {
+      "frame": 118,
+      "seconds": 4.916666666666667,
+      "sha256": "e6b66f5a5014fb947b7336def3653ced1621264d1543baf09f1843f46570a7e5"
+    },
+    {
+      "frame": 135,
+      "seconds": 5.625,
+      "sha256": "873e313c8ccf6bdd0939da2bee01d6c680be5aaea11b76f56278ea2238ec4416"
+    },
+    {
+      "frame": 174,
+      "seconds": 7.25,
+      "sha256": "a14a52dcbdec2453144a813e7706a1c590d1ad960cf406d173cf3f357114c2f6"
+    },
+    {
+      "frame": 198,
+      "seconds": 8.25,
+      "sha256": "2c8d48a99e0280a54a8cb3bafc23a4769ae6d7bbe457f5766f1a59caad9eed26"
+    },
+    {
+      "frame": 236,
+      "seconds": 9.833333333333334,
+      "sha256": "977977076a76b0760dd6b4ad8c9f5997f9ff4cbecedd36423d505aec9569e7f6"
+    },
+    {
+      "frame": 255,
+      "seconds": 10.625,
+      "sha256": "df99f0c057a4343db9a3901835fe4dcbd06772fc041ca06394346e2ec286382c"
+    },
+    {
+      "frame": 293,
+      "seconds": 12.208333333333334,
+      "sha256": "7f14f443caa5112fd87e6f4bd7f62ce4c545f66cb9624f299165a7ca0b92f092"
+    },
+    {
+      "frame": 319,
+      "seconds": 13.291666666666666,
+      "sha256": "43b31e293657a892a80b60ccbd8e1f67b45342b4689d75dedf8343e5f52605c2"
+    },
+    {
+      "frame": 351,
+      "seconds": 14.625,
+      "sha256": "6b620c30b0b57c7f82469b1e04b24825d6f68e3c716256f6cb3fd817744b5940"
+    },
+    {
+      "frame": 382,
+      "seconds": 15.916666666666666,
+      "sha256": "b859b208f5fd0fbb5a86431c0a6bc50f657f5a8d51c06347f8d312f43912a271"
+    },
+    {
+      "frame": 409,
+      "seconds": 17.041666666666668,
+      "sha256": "fa7426edaf05d662204833873543aa3f05f6acc11f8ad1a52d7b72dd74268869"
+    },
+    {
+      "frame": 438,
+      "seconds": 18.25,
+      "sha256": "c6c089a941900ae7a5636469e7dcf25f0ec40e2c6806facbac13e8e36a6209e1"
+    },
+    {
+      "frame": 466,
+      "seconds": 19.416666666666668,
+      "sha256": "d798385dd689d3a64cae6a1c791f48f3e519a4b5637ce1ed56a40db3cfd1d843"
+    },
+    {
+      "frame": 479,
+      "seconds": 19.958333333333332,
+      "sha256": "e8b3eee6da4df36161828a299474f84b47382f08e578191cc583bd7d1a686142"
+    },
+    {
+      "frame": 500,
+      "seconds": 20.833333333333332,
+      "sha256": "7a659105fcfb32d3090ccc997db9144adbb38c8880546256fd4b061d0e3b7650"
+    },
+    {
+      "frame": 531,
+      "seconds": 22.125,
+      "sha256": "7a659105fcfb32d3090ccc997db9144adbb38c8880546256fd4b061d0e3b7650"
+    },
+    {
+      "frame": 569,
+      "seconds": 23.708333333333332,
+      "sha256": "7a659105fcfb32d3090ccc997db9144adbb38c8880546256fd4b061d0e3b7650"
+    }
+  ]
+}
