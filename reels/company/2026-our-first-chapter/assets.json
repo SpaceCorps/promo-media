@@ -1,0 +1,98 @@
+{
+  "asset_policy": "Only company-owned already-public demo visuals. Original soundtrack removed; no live account screens or private content. Vendored bytes preserve source version.",
+  "assets": {
+    "obop-crm": {
+      "kind": "image",
+      "url": "https://raw.githubusercontent.com/SpaceCorps/obop/main/src/web/apps/site/public/pictures/apps/crm.png",
+      "note": "Public company product screenshot",
+      "path": "assets/obop-crm.png",
+      "sha256": "ce4ddc01c6adbc3459285888fc8b10baf05af32bb26c1a577f276bcd7178c1f0",
+      "original_public_sha256": "ce4ddc01c6adbc3459285888fc8b10baf05af32bb26c1a577f276bcd7178c1f0"
+    },
+    "obop-sales": {
+      "kind": "image",
+      "url": "https://raw.githubusercontent.com/SpaceCorps/obop/main/src/web/apps/site/public/pictures/apps/sales.png",
+      "note": "Public company product screenshot",
+      "path": "assets/obop-sales.png",
+      "sha256": "bcf710aab1e3a2f179bd9a4af838589cc70f32cf801358c5099bd0e9637c795c",
+      "original_public_sha256": "bcf710aab1e3a2f179bd9a4af838589cc70f32cf801358c5099bd0e9637c795c"
+    },
+    "obop-dashboard": {
+      "kind": "image",
+      "url": "https://obop.dev/observability/dashboard.png",
+      "note": "Public company product screenshot; demo values",
+      "path": "assets/obop-dashboard.png",
+      "sha256": "7b2fa79d652bfbebdeaab80a98de817da4872d00fa5c859d807e3bf895c5402f",
+      "original_public_sha256": "7b2fa79d652bfbebdeaab80a98de817da4872d00fa5c859d807e3bf895c5402f"
+    },
+    "spacecorps-trailer": {
+      "kind": "video",
+      "url": "https://play.spacecorps.tech/media/spacecorps-2027-trailer-20261214.mp4",
+      "note": "Official public gameplay trailer; picture track copied without audio",
+      "path": "assets/game-video-only.mp4",
+      "sha256": "5bc7d9fb6be03fe7b576338796ffaf329211f58d83ca6cbbac5fc4372cd6cc90",
+      "original_public_sha256": "4a1905bae7e490c4f93a84fe99d5761eef0a279141536534bf0ca9e100ef3658"
+    },
+    "zombies-demo": {
+      "kind": "video",
+      "url": "https://raw.githubusercontent.com/SpaceCorps/promo-media/main/reels/videos/one-zombie.mp4",
+      "note": "Previously published company gameplay promo, in development; picture track copied without audio",
+      "path": "assets/zombies-video-only.mp4",
+      "sha256": "0bf95462a813e8e9c86e041d456889c80af4fd8064220939d33f61772f4e0898",
+      "original_public_sha256": "95664873c60eee1c0dd1fbc630276c17028063fca2db72930dae30c6b396c945"
+    },
+    "space3d-demo": {
+      "kind": "video",
+      "url": "https://space3d.dev/video/hero.mp4",
+      "note": "Official public engine demo; picture track copied",
+      "path": "assets/engine-demo-video-only.mp4",
+      "sha256": "e26f42d6ecef8891ea7609fb71f13c748a198b5f2a083e2bc2124d7f1c285a0e",
+      "original_public_sha256": "47b76e6eb407fcdd16591afb2c83c1fbf65ecebdf232e053ae7a05b6c5a1f0f7"
+    },
+    "space3d-dubai": {
+      "kind": "image",
+      "url": "https://spacecorps.tech/blog/media/space3d-dubai-december.webp",
+      "note": "Official public procedural Dubai demo render",
+      "path": "assets/engine.webp",
+      "sha256": "3ca0be9a348bcc84e98f5662565b819bde2f5c245746e7f14f4b97b6738545f3",
+      "original_public_sha256": "3ca0be9a348bcc84e98f5662565b819bde2f5c245746e7f14f4b97b6738545f3"
+    },
+    "runner-dashboard": {
+      "kind": "image",
+      "url": "https://spacecorps.tech/blog/media/open-runner-dashboard.png",
+      "note": "Published Open Runner dashboard screenshot",
+      "path": "assets/runner.png",
+      "sha256": "3569bc0c6650d01b4cc5dec902aad0a0a6084d752d4704e575df0fa40ad44be9",
+      "original_public_sha256": "3569bc0c6650d01b4cc5dec902aad0a0a6084d752d4704e575df0fa40ad44be9"
+    },
+    "mostactive-screenshot": {
+      "kind": "image",
+      "url": "https://raw.githubusercontent.com/SpaceCorps/mostactivedevs/main/docs/screenshot.png",
+      "note": "Published screenshot with sample/demo developer data, not a live account",
+      "path": "assets/mostactive.png",
+      "sha256": "02ce5ab332230cb10cfa7578f45b081cb517ab51c949de5d2f142cc5431be33f",
+      "original_public_sha256": "02ce5ab332230cb10cfa7578f45b081cb517ab51c949de5d2f142cc5431be33f"
+    },
+    "task-performance": {
+      "kind": "image",
+      "url": "https://raw.githubusercontent.com/SpaceCorps/RustTaskManager/main/docs/performance.png",
+      "note": "Published performance-monitor screenshot",
+      "path": "assets/task.png",
+      "sha256": "3f34bedb89f710e2ba03140724ea034ca429c81c78fec67b588363b8c8f0769f",
+      "original_public_sha256": "3f34bedb89f710e2ba03140724ea034ca429c81c78fec67b588363b8c8f0769f"
+    },
+    "molecular-crystal": {
+      "kind": "image",
+      "url": "https://spacecorps.tech/img/molecular-1200.webp",
+      "note": "Company-published molecular simulation image",
+      "path": "assets/molecular.webp",
+      "sha256": "501535d11d3bca1008030ea9877b5abd9d3729930b5e344f5360eede3d404034",
+      "original_public_sha256": "501535d11d3bca1008030ea9877b5abd9d3729930b5e344f5360eede3d404034"
+    }
+  },
+  "fonts": {
+    "fonts/Geist-Regular.ttf": "85a1c6b18a6b0a06dfe9fd4f6d6a5d4979f74ec861eaef4bc7868b5492b8a117",
+    "fonts/Geist-Medium.ttf": "3a3b36f0d0b981f4857f7f00eeef4a5ee123605575d362ab31ee7c19e3d11f2f",
+    "fonts/OFL.txt": "021caa749f89fecd7c2e40a50499de29e84d2bc19251659b47d499c2fbfffc17"
+  }
+}
